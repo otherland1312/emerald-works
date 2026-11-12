@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below. Code is under MIT. Text and figures are under CC BY 4.0."
-title: "Factory studies: empirical studies run by an AI research pipeline"
+title: "Emerald Works: empirical studies run by an AI research pipeline"
 authors:
   - name: "PI"
-repository-code: "https://github.com/otherland1312/factory-studies"
+repository-code: "https://github.com/otherland1312/emerald-works"
 license: MIT
 date-released: 2026-11-12
 version: 0.1.0
