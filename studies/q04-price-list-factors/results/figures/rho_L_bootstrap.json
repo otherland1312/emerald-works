@@ -1,0 +1,1 @@
+{"name": "rho_L_bootstrap", "kind": "hist", "labels": ["corr(F+, F-)", "Number of bootstrap replicates"], "n_plotted": 200, "n_inferential": "rho_L_n_boot_used"}

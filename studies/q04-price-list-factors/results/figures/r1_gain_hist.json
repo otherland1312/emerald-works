@@ -1,0 +1,1 @@
+{"name": "r1_gain_hist", "kind": "hist", "labels": ["Per-person gain (nats per held-out screen)", "Number of persons"], "n_plotted": 200, "n_inferential": "r1_n_units"}

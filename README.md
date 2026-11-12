@@ -8,12 +8,12 @@
 
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-lightgrey)](LICENSE-text)
-[![Status: exploratory](https://img.shields.io/badge/status-exploratory-orange)](studies/b20-rating-stability/SUMMARY.md)
+[![Status: exploratory](https://img.shields.io/badge/status-exploratory-orange)](#studies)
 
 </div>
 
 > [!IMPORTANT]
-> An AI pipeline (Claude models in the Research Factory) made the plans, code and reports. AI critics reviewed each step. A second script re-checked the key numbers. The PI chose the questions, made the decisions and is accountable for this repo.
+> An AI pipeline (Claude models in the Research Factory) made the plans, code and reports. AI critics reviewed each step. A second script re-checked part of the key numbers (see each study). The PI chose the questions, made the decisions and is accountable for this repo.
 >
 > These are AI reviews, not peer review. No study here has had an independent human expert review yet.
 
@@ -22,11 +22,37 @@
 | Study | Question | Result | Status |
 |---|---|---|---|
 | [B20](studies/b20-rating-stability/SUMMARY.md) | Do happiness ratings follow a stable personal pattern across repeated plays of a phone game? | Rating level passes the stability bar narrowly (0.54 against 0.5). One drift simulation would erase this margin. The response to wins and losses changes a lot between plays. | Exploratory. Weak evidence. Confirmation test pending. |
+| [Q04](studies/q04-price-list-factors/SUMMARY.md) | Do a person's answers on some price-list screens help to predict where the person switches on a different family of screens? | One person factor adds a small gain (0.019 nats per screen, fixed-gain 90% CI 0.002 to 0.035). This CI is likely too narrow. After refit widening it includes zero, so the result is borderline. Men and women differ (0.043 against -0.003). The predicted probabilities are too sharp. The second script did not confirm 121 of 253 key numbers. | Exploratory pilot (200 persons). Weak evidence. Confirmation not started. |
 
-This list will show every study that the pipeline runs. This includes stopped and failed studies.
+See Runs below for every study, including stopped ones.
 
 > [!WARNING]
-> The re-check is a code check. It is not an independent replication. Some B20 rules were set while results were visible. The study plans are not public pre-registrations. No novelty claim is made.
+> The re-check is a code check. It is not an independent replication. In all studies, some rules were set while results were visible. The study plans are not public pre-registrations. No novelty claim is made.
+
+## Runs
+
+<details>
+<summary><b>All study projects in the pipeline (status on 12 Nov 2026)</b></summary>
+
+<br>
+
+| Card | Question | Status |
+|---|---|---|
+| B20 | Do happiness ratings follow a stable personal pattern across repeated plays of a phone game? | Reported. [Published](studies/b20-rating-stability/SUMMARY.md). |
+| Q04 | Do a person's answers on some price-list screens help to predict where the person switches on a different family of screens? | Reported. [Published](studies/q04-price-list-factors/SUMMARY.md). |
+| B22 | For a new id in the phone game, how much do individual happiness models gain over the population model when they predict the next mood rating? | Back at the analysis stage. The paper review sent it back for one analysis round. |
+| B31 | How stable are happiness-model parameters across repeated plays, and how much change is more than estimation noise? | Running at the data stage. |
+| C33 | In AI agent logs, does the risk of the earliest step error rise as the context fills? | Paused at the question stage. |
+| C35 | On AutumnBench, is Gemini 2.5 Flash worse than Gemini 2.5 Pro by more than a fixed margin? | Paused at the question stage. |
+| C36 | Exploratory version of C33. | Stopped. Main number not estimable from the data. |
+| C37 | Exploratory version of C35. | Paused at the data stage. |
+| C38 | Earlier card for the C39 question. | Stopped. Duplicate of C39. |
+| C39 | On AutumnBench deposit B, how does spend differ by challenge type across vendors? Descriptive only. | Running, just started. |
+| Study 1 (no card id) | How does mood couple to later choices? Planned as a confirmatory study. | Paused at the design stage. |
+
+The labs also hold candidate cards. These have not started as studies, so the table does not show them.
+
+</details>
 
 ## Read more
 
@@ -48,7 +74,7 @@ This list will show every study that the pipeline runs. This includes stopped an
 | `results/` | All result numbers and figures |
 | `audit/` | The interpretation rounds |
 
-The full reports and records are copied unchanged from the pipeline. They contain run ids, task numbers and commit hashes. These refer to the private pipeline repo. Some records describe the re-check in stronger words than this page. Step 5 in [METHOD.md](METHOD.md) gives its exact meaning.
+The full reports and records are copied from the pipeline. They are unchanged except for a few operational lines. These are marked "[operational detail removed]". Some record lines are cut mid-word in the source. They contain run ids, task numbers and commit hashes. These refer to the private pipeline repo. Some records describe the re-check in stronger words than this page. Step 5 in [METHOD.md](METHOD.md) gives its exact meaning.
 
 </details>
 
