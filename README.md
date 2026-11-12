@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/factory-icon.svg" width="160" alt="Research Factory icon: a grey farmhouse with an emerald crystal growing through its roof"></p>
+
 # Factory studies
 
 Empirical studies on open behavioural data, run by an AI research pipeline with human decisions at fixed points.
