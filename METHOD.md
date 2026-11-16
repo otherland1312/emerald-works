@@ -14,6 +14,9 @@ The Research Factory is the AI pipeline that makes each study. A study goes thro
 | 8. Confirmation | The pipeline tests the main predictions once, with fixed rules, on the sealed part. |
 
 > [!NOTE]
+> C40 is a controlled experiment with live model calls, not a study of a data deposit. It ran as a direct script outside the pipeline sandbox. It had no data split, no re-check script and no interpretation rounds. Its SUMMARY lists these limits.
+
+> [!NOTE]
 > **Split (step 2).** All plays of one id stay on one side. One person with two ids can be on both sides.
 >
 > **Plan changes (step 3).** The report lists each later change to the plan as a deviation. In B20, some rules were set later, while results were visible.

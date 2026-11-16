@@ -8,6 +8,7 @@
 | B20 | Rutledge, Risky decision and happiness task (The Great Brain Experiment smartphone app), version 4 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | B22 | Same deposit as B20 (also Dryad doi 10.5061/dryad.prr4xgxkk) | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | Q04 | Econographics replication data (YouGov, one wave), version 1 | [Harvard Dataverse, doi 10.7910/DVN/IGVOFO](https://doi.org/10.7910/DVN/IGVOFO) | CC0 1.0 |
+| C40 | Own test items, made by a script with fixed seeds (no outside data, no human data) | [`gen_items_main.py`](studies/c40-agent-names/code/gen_items_main.py) | Items CC BY 4.0, code MIT |
 
 ## The GBE deposit
 
@@ -28,6 +29,10 @@ The pipeline split the persons once, at random, 60 to 40, into an exploration pa
 
 > [!WARNING]
 > The split is not public. A run on the full deposit draws a different pilot and gives different numbers.
+
+## The C40 items
+
+C40 uses no outside data. A script makes all items and computes every answer in code. The items are test items for analysis only. The item files are not in this repo. The script makes them again with the sha256 hashes in the C40 plan. The public copy cannot repeat the overlap check against the pilot items, because those items are not in this repo. The raw call records with the model outputs are not in this repo.
 
 ## Rules for use
 
@@ -70,3 +75,14 @@ The pipeline split the persons once, at random, 60 to 40, into an exploration pa
 
 > [!NOTE]
 > The script draws the 200-person pilot from the persons in the table. With the full deposit, it draws a different pilot.
+
+## Run the C40 scripts
+
+1. In `code/`, run `python3 gen_items_main.py --seed 5040 --prefix items_main --na 26 --nb 300 --nc 170`. It writes the 3 item files next to the script.
+2. Get Claude Code 2.1.319 and log in. Give the path of the binary with `--claude-bin` or the environment variable `FACTORY_CLAUDE_BIN`.
+3. Run `python3 run_c40_main.py --dry-run`. It shows the planned calls and makes no call.
+4. Run `python3 run_c40_main.py`. The main run made 4,313 call attempts and cost about 206 USD. The script stops new calls at 248 USD (`--max-usd`). The main run added the calibration spend with `--spent-before 0.268`. The script writes `runs/<YYYYMMDD>-main/calls.jsonl` in the current folder.
+5. Run `python3 analyze_c40_main.py runs/<YYYYMMDD>-main/calls.jsonl --out results > results.md`. The script writes `results.json`. It prints the tables, and the redirect saves them as `results.md`.
+
+> [!NOTE]
+> Model outputs change from run to run. A new run gives new numbers, not the same numbers. The scripts changed only in their local paths for publication.
