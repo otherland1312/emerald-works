@@ -6,15 +6,16 @@
 | Study | Dataset | Source | Licence |
 |---|---|---|---|
 | B20 | Rutledge, Risky decision and happiness task (The Great Brain Experiment smartphone app), version 4 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
+| B22 | Same deposit as B20 (also Dryad doi 10.5061/dryad.prr4xgxkk) | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | Q04 | Econographics replication data (YouGov, one wave), version 1 | [Harvard Dataverse, doi 10.7910/DVN/IGVOFO](https://doi.org/10.7910/DVN/IGVOFO) | CC0 1.0 |
 
 ## The GBE deposit
 
-The deposit is public under CC0. It uses anonymous sequential ids. It also has a file with depression questionnaire data (`depData`). B20 does not use that file. We give no legal opinion on the data protection status of the deposit.
+The deposit is public under CC0. It uses anonymous sequential ids. It also has a file with depression questionnaire data (`depData`). B20 and B22 do not use that file. We give no legal opinion on the data protection status of the deposit.
 
-## Exploration and confirmation split (B20)
+## Exploration and confirmation split (B20 and B22)
 
-The pipeline split the ids once, at random, 60 to 40. The exploration part has 28,386 ids. The confirmation part has 18,681 ids. B20 used only the exploration part.
+The pipeline split the ids once, at random, 60 to 40. The exploration part has 28,386 ids. The confirmation part has 18,681 ids. B20 and B22 used only the exploration part. B22 split the exploration ids again, by a fixed hash, into training ids and test ids.
 
 > [!WARNING]
 > The confirmation data is public in the deposit. It is sealed only inside our pipeline. We will publish the split when we run the confirmation test. Until then, a run on the full deposit gives different numbers.
@@ -41,6 +42,19 @@ The pipeline split the persons once, at random, 60 to 40, into an exploration pa
 4. `code/rederive.py` has the data folder in its code. Change it there too.
 5. Set the environment variable `FACTORY_SANDBOX_S` to a time budget in seconds, for example `21600`.
 6. Run the scripts. They write figures and results to `/out/`.
+
+> [!NOTE]
+> Until the split is public, you cannot reproduce the numbers exactly. A run on the full deposit mixes in the held-back ids.
+
+## Run the B22 scripts
+
+1. Get `subjData.tsv` as for B20. The scripts expect it at `/data/gbe-dryad-prr4xgxkk/subjData.tsv`. It has only the exploration ids.
+2. Get `code/vocabulary.csv`. The analysis script expects it at `/job/vocabulary.csv`.
+3. In `code/analysis.py`, set `DATA` and `VOCAB` at the top to your copies.
+4. In `code/rederive.py`, change `ROOT` at the top.
+5. Set the environment variable `FACTORY_SANDBOX_S` to a time budget in seconds. The pipeline allowed one run up to 6 hours. `analysis.py` applies its time check only when this variable is set. `rederive.py` uses 21600 seconds if it is not set.
+6. To keep checkpoints and allow a resume, set `FACTORY_CKPT=/ckpt`.
+7. Run `analysis.py`, then `rederive.py`. Both write `/out/results.json`, so copy it away between the two runs. The output folder `/out/` is fixed in `analysis.py` and `code/factoryplot.py`.
 
 > [!NOTE]
 > Until the split is public, you cannot reproduce the numbers exactly. A run on the full deposit mixes in the held-back ids.

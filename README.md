@@ -23,6 +23,7 @@
 |---|---|---|---|
 | [B20](studies/b20-rating-stability/SUMMARY.md) | Do happiness ratings follow a stable personal pattern across repeated plays of a phone game? | Rating level passes the stability bar narrowly (0.54 against 0.5). One drift simulation would erase this margin. The response to wins and losses changes a lot between plays. | Exploratory. Weak evidence. Confirmation test pending. |
 | [Q04](studies/q04-price-list-factors/SUMMARY.md) | Do a person's answers on some price-list screens help to predict where the person switches on a different family of screens? | One person factor adds a small gain (0.019 nats per screen, fixed-gain 90% CI 0.002 to 0.035). This CI is likely too narrow. After refit widening it includes zero, so the result is borderline. Men and women differ (0.043 against -0.003). The predicted probabilities are too sharp. The second script did not confirm 121 of 253 key numbers. | Exploratory pilot (200 persons). Weak evidence. Confirmation not started. |
+| [B22](studies/b22-new-id-mood-prediction/SUMMARY.md) | For a new id in the phone game, how much do individual happiness models gain over population models when they predict the next mood rating? | The individual model beats its population model by 0.62 nats per rating (95% CI 0.60 to 0.63). It also beats a rule that expects the last rating again, by 0.41. The gain grows with ratings seen. It can come from slider habits, not mood. Up to 0.57 of test ids share a profile with a training id. | Exploratory. Moderate evidence for 6 of 8 predictions, weak for dynamics and calibration. Confirmation not started. |
 
 See Runs below for every study, including stopped ones.
 
@@ -32,7 +33,7 @@ See Runs below for every study, including stopped ones.
 ## Runs
 
 <details>
-<summary><b>All study projects in the pipeline (status on 12 Nov 2026)</b></summary>
+<summary><b>All study projects in the pipeline (status on 12 Nov 2026, B22 on 16 Nov 2026)</b></summary>
 
 <br>
 
@@ -40,7 +41,7 @@ See Runs below for every study, including stopped ones.
 |---|---|---|
 | B20 | Do happiness ratings follow a stable personal pattern across repeated plays of a phone game? | Reported. [Published](studies/b20-rating-stability/SUMMARY.md). |
 | Q04 | Do a person's answers on some price-list screens help to predict where the person switches on a different family of screens? | Reported. [Published](studies/q04-price-list-factors/SUMMARY.md). |
-| B22 | For a new id in the phone game, how much do individual happiness models gain over the population model when they predict the next mood rating? | Back at the analysis stage. The paper review sent it back for one analysis round. |
+| B22 | For a new id in the phone game, how much do individual happiness models gain over population models when they predict the next mood rating? | Reported. [Published](studies/b22-new-id-mood-prediction/SUMMARY.md). |
 | B31 | How stable are happiness-model parameters across repeated plays, and how much change is more than estimation noise? | Running at the data stage. |
 | C33 | In AI agent logs, does the risk of the earliest step error rise as the context fills? | Paused at the question stage. |
 | C35 | On AutumnBench, is Gemini 2.5 Flash worse than Gemini 2.5 Pro by more than a fixed margin? | Paused at the question stage. |

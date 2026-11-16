@@ -1,0 +1,1 @@
+{"name": "b22_perid_gain_H_over_P", "kind": "hist", "labels": ["Per-id mean gain of H over P (nats per rating)", "Number of held-out ids"], "n_plotted": 10159, "n_inferential": "n_ids_heldout"}

@@ -1,0 +1,110 @@
+label,meaning
+id,Deposit unit column in subjData; one GBE id read as a new id (install); no unit
+data,Deposit column in subjData; per-play numeric matrix of trials and ratings with column names in dataHdr; units per dataHdr (stage 5)
+dataHdr,Deposit column in subjData; list of column names of data; text
+designVersion,Deposit column; app design version of a play (1 to 5); 1-2 ratio design and 3-5 uncorrelated design; categorical
+deviceType,Deposit column; device type string of the id; categorical; levels under 1% of training ids pooled as other for covariates
+timesPlayed,Deposit column; play counter used to pick the first play (value 1); count; definition [unverified] until stage 5
+dayNumber,Deposit column; [unverified] read as days counted from the first play (README line 20 states days are counted from first play but does not name the field); used only to order plays if stage 5 needs the first-play fallback; days
+age,Deposit column; self-reported age in years; used only for report age bands
+location,Deposit column; numeric location code; used only for report groups; not decoded and not linked
+isFemale,Deposit column; survey field; used only inside the stage 5 duplicate-profile leakage count (no linking); not a predictor
+education,Deposit column; survey field; used only inside the stage 5 duplicate-profile leakage count (no linking); not a predictor
+nativeLanguage,Deposit column; survey field; used only inside the stage 5 duplicate-profile leakage count (no linking); not a predictor
+lifeSatisfaction,Deposit column; survey field; used only inside the stage 5 duplicate-profile leakage count (no linking); not a predictor
+rating,Derived from the happiness rating column of data named in dataHdr (stage 5); raw slider units
+rating_scaled,Derived; rating rescaled to 0 to 1 by the scale ends; unitless
+r,Derived; rating resolution on the rating_scaled scale from the documented slider resolution or else the most common step between sorted distinct values; unitless
+rating_position,Derived; position j of a rating in the first play (1 to 12); count
+k,Derived; number of the id's own ratings already seen before the target rating; target is rating k+1; count 0 to 11
+trial_index,Derived from data; trial number within the play (1 to 30); count
+CR,Derived; certain amount if the safe option was chosen else 0; game points divided by 100
+EV,Derived; mean of the two gamble outcomes if the gamble was chosen else 0; game points divided by 100
+RPE,Derived; gamble outcome minus EV if the gamble was chosen else 0; game points divided by 100
+kernel_CR,Derived; exponentially forgetting sum of past CR with factor gamma; game points divided by 100
+kernel_EV,Derived; exponentially forgetting sum of past EV with factor gamma; game points divided by 100
+kernel_RPE,Derived; exponentially forgetting sum of past RPE with factor gamma; game points divided by 100
+T_trial,Derived; trials completed before the rating divided by 30; unitless 0 to 1
+L_prev,Derived; rating_scaled of the previous rating (0 for rating 1); used by H0sda Ha and R1; unitless 0 to 1
+first_rating,Derived; indicator 1 for rating 1 else 0; used by H0sda and Ha; unitless
+end_heavy,Derived; indicator 1 if more than 6 of the id's 12 first-play ratings are exactly 0 or 1 on rating_scaled; unitless
+design_family,Derived; designVersion of the first play grouped as design12 (1-2) or design35 (3-5); categorical
+device_group,Derived from deviceType; slots dev1 dev2 dev3 (three levels with most training ids) and devother; categorical
+age_band,Derived from age; age18to29 age30to39 age40to49 age50to59 age60plus; categorical
+location_group,Derived from location; slots loc1 loc2 loc3 (three codes with most training ids) and locother; categorical
+logscore,Derived; log predictive probability of the rating bin of width r under a model; nats per rating
+gain,Derived; raw contrast: logscore of model A minus logscore of model B for the same rating; nats per rating
+U,Derived; update gain of a model over its own prior predictive M_prior for the same rating; 0 at k = 0; nats per rating
+dm,Derived; difference of update gains of A over B (U of A minus U of B) for the same rating; descriptive and inertia label; nats per rating
+HHwg,Derived; H2 decision contrast: logscore H minus logscore H_wg for the same rating; 0 at k = 0 by construction; nats per rating
+HHw,Derived; descriptive: logscore H minus logscore H_w (outcome weights given individual gamma; not a pure component); 0 at k = 0 by construction; nats per rating
+HwHwg,Derived; descriptive: logscore H_w minus logscore H_wg (forgetting-indexed population profile including its g-specific mean outcome weights); 0 at k = 0 by construction; nats per rating
+HHwgm,Derived; descriptive: logscore H minus logscore H_wgm (g-marginal-frozen reference); 0 at k = 0 by construction; nats per rating
+pi_gs_mi,Derived; mutual information between gamma and sigma components under H's fitted joint prior weights pi(g s); nats
+H0sdH0sdw,Derived; H5 decision contrast: logscore H0sd minus logscore H0sd_w for the same rating; 0 at k = 0 by construction; nats per rating
+Dm,Derived; difference of update gains U_H minus U_H0sd; descriptive only; nats per rating
+D,Derived; raw dynamics contrast H minus H0sd log score; descriptive; nats per rating
+HHwg_perm,Derived; H over H_wg contrast on within-id permuted ratings; nats per rating
+E,Derived; per-id real HHwg minus mean permuted HHwg at k; nats per rating
+pit,Derived; randomised probability integral transform value of a rating; unitless 0 to 1
+P,Figure label; population model; hierarchical prior predictive of H (H_prior) with designVersion and deviceType
+P0,Figure label; population model without covariates (robustness reference)
+H0,Figure label; individual intercept model with single sigma_P
+H0s,Figure label; individual intercept and residual SD model
+H0m,Figure label; H0s with sigma mixture weights frozen at the prior; H4 reference
+H0sd,Figure label; individual intercept residual SD and drift model
+H0sd_w,Figure label; H0sd with the drift slope frozen at its prior given the intercept; prior predictive equals H0sd_prior; H5 reference
+H0sda,Figure label; H0sd plus individual weight on the previous rating (inertia step in the main ladder)
+Hg,Figure label; H0sd plus one individual multiplier on the population outcome part
+H,Figure label; all linear weights individual plus individual residual SD and forgetting joint mixture
+H_w,Figure label; H with the outcome weights (wCR wEV wRPE) frozen at their prior given intercept and drift but forgetting (g) weights still updated; prior predictive equals P; descriptive
+H_wg,Figure label; H_w with the forgetting (g) mixture weights also frozen at the prior pi(g given s) and sigma weights updated; prior predictive equals P; H2 reference
+H_wgm,Figure label; H_w with the gamma marginal frozen at pi(g) and sigma weights updated within each g; prior predictive equals P; descriptive
+Ha,Figure label; H plus an individual weight on the previous rating with the H0sda fixed part (robustness)
+H_fix,Figure label; full-covariance hierarchical prior at gamma_star and sigma_P scored by its conjugate predictive (H7 main)
+N,Figure label; independent normal-prior model of the linear weights scored by its conjugate posterior predictive
+N_map,Figure label; N scored as a plug-in at the posterior mode (robustness)
+R1,Figure label; lag-1 persistence population reference (previous rating plus population dynamics)
+M_prior,Figure label; a model's own prior predictive applied at every target with no update
+H0_prior,Figure label; prior predictive of H0
+H0s_prior,Figure label; prior predictive of H0s (equal to H0m_prior)
+H0sd_prior,Figure label; prior predictive of H0sd (equal to H0sd_w_prior)
+H0sda_prior,Figure label; prior predictive of H0sda (uses the observed lag regressor)
+Hg_prior,Figure label; prior predictive of Hg
+Ha_prior,Figure label; prior predictive of Ha
+H_fix_prior,Figure label; prior predictive of H_fix
+H_w_prior,Figure label; prior predictive of H_w (equal to P)
+H_wg_prior,Figure label; prior predictive of H_wg (equal to P)
+H_wgm_prior,Figure label; prior predictive of H_wgm (equal to P)
+N_prior,Figure label; prior predictive of N
+S0,Figure label; dry-run scenario with no outcome-weight spread and gamma 0.6 for all ids (H2 null)
+S1,Figure label; dry-run scenario with outcome-weight SD 0.2 and gamma 0.6 for all ids
+S1g,Figure label; dry-run scenario with outcome-weight SD 0 and individual gamma uniform on 0.3 to 0.9
+S0d,Figure label; dry-run scenario with drift SD 0 (H5 null)
+S1d,Figure label; dry-run scenario with drift SD 0.2 (H5 signal)
+S1d_half,Figure label; dry-run scenario with drift SD 0.1 (H5 descriptive)
+k (ratings seen),Figure axis; number of the id's own ratings already seen; count 0 to 11
+Gain over P (nats per rating),Figure axis; mean held-out log score difference of a model over P; nats per rating
+Update gain over own prior (nats per rating),Figure axis; mean held-out U of a model at k; nats per rating
+Gain of H over H_wg (nats per rating),Figure axis; mean held-out HHwg at k (H2 decision contrast); nats per rating
+Gain of H over H_w (nats per rating),Figure axis; mean held-out HHw at k (descriptive outcome-weight piece); nats per rating
+Gain of H_w over H_wg (nats per rating),Figure axis; mean held-out HwHwg at k (descriptive forgetting-indexed population profile piece); nats per rating
+Gain of H over H_wgm (nats per rating),Figure axis; mean held-out HHwgm at k (descriptive g-marginal-frozen reference); nats per rating
+Gain of H0sd over H0sd_w (nats per rating),Figure axis; mean held-out H0sd minus H0sd_w at k (H5 decision contrast); nats per rating
+D(k) dynamics or response inertia (nats per rating),Figure axis; raw H over H0sd gain at k; descriptive; nats per rating
+Difference of update gains Dm(k) (nats per rating),Figure axis; mean held-out Dm at k; descriptive; nats per rating
+Permutation null H over H_wg (nats per rating),Figure axis; HHwg_perm at k averaged over permutation repeats; nats per rating
+Gain of H over H0sda (nats per rating),Figure axis; raw or matched H minus H0sda gain at k as stated in the legend; nats per rating
+Gain of Ha over H0sda (nats per rating),Figure axis; matched Ha minus H0sda gain at k; nats per rating
+Gain of H_fix over N (nats per rating),Figure axis; H_fix minus N gain at k; nats per rating
+Gain over R1 (nats per rating),Figure axis; mean held-out log score difference of a model over R1; nats per rating
+Log score of P (nats per rating),Figure axis; P's own mean held-out log score by rating position; nats per rating
+PIT value,Figure axis; randomised PIT value; unitless 0 to 1
+Share of ratings,Figure axis; share of held-out ratings in a PIT bin; proportion
+Coverage,Figure axis; share of held-out ratings inside the central 50% or 90% predictive interval; proportion
+Per-id mean gain of H over P (nats per rating),Figure axis; per-id average over k 1 to 11 of H minus P log score; nats per rating
+Per-id mean gain of H over H_wg (nats per rating),Figure axis; per-id average over k 1 to 11 of H minus H_wg log score; nats per rating
+Number of held-out ids,Figure axis; count of held-out ids per histogram bin; count
+Group,Figure axis; report group slot (design family device group age band or location group); categorical
+Model,Figure legend; model name from the ladder; categorical
+Scenario,Figure legend; dry-run scenario name (S0 S1 S1g S0d S1d S1d_half); categorical
