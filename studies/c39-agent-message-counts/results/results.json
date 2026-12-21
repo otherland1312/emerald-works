@@ -1,0 +1,694 @@
+{
+  "numbers": {
+    "n_units": 24.0,
+    "n_env": 8.0,
+    "n_traj": 142.0,
+    "n_traj_empty": 2.0,
+    "n_traj_near_zero": 0.0,
+    "challenge_type_source": 0.0,
+    "environment_source": 1.0,
+    "n_variants_found": 3.0,
+    "n_rows_not_analysed_variants": 7566.0,
+    "n_nonturn_rows": 40.0,
+    "n_nonturn_anthropic_va": 2.0,
+    "n_nonturn_anthropic_vr": 0.0,
+    "n_nonturn_google_va": 2.0,
+    "n_nonturn_google_vr": 5.0,
+    "n_nonturn_openai_va": 30.0,
+    "n_nonturn_openai_vr": 1.0,
+    "n_traj_anthropic_va": 24.0,
+    "s_median_anthropic_va": 33.0,
+    "s_nearzero_share_anthropic_va": 0.0,
+    "n_traj_anthropic_vr": 24.0,
+    "s_median_anthropic_vr": 27.5,
+    "s_nearzero_share_anthropic_vr": 0.0,
+    "n_traj_google_va": 23.0,
+    "s_median_google_va": 30.0,
+    "s_nearzero_share_google_va": 0.041666666666666664,
+    "n_traj_google_vr": 24.0,
+    "s_median_google_vr": 34.0,
+    "s_nearzero_share_google_vr": 0.0,
+    "n_traj_openai_va": 24.0,
+    "s_median_openai_va": 37.0,
+    "s_nearzero_share_openai_va": 0.0,
+    "n_traj_openai_vr": 23.0,
+    "s_median_openai_vr": 32.0,
+    "s_nearzero_share_openai_vr": 0.041666666666666664,
+    "n_server_logs": 0.0,
+    "n_actions_json_files": 0.0,
+    "n_results_files_found": 0.0,
+    "n_mfp_prompt_files_found": 0.0,
+    "raw_members_mounted": 0.0,
+    "mfp_hash_ok": 1.0,
+    "mfp_hash_from_file": 0.0,
+    "n_results_files": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_results_rows": {
+      "value": null,
+      "not_estimable": true
+    },
+    "results_rows_per_env_run_max": {
+      "value": null,
+      "not_estimable": true
+    },
+    "results_one_to_many": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_join_unmatched_results": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_join_unmatched_problems": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gate_t_tested": 0.0,
+    "n_gate_t_unassignable_lines": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_gate_t_unassignable_lines_anthropic": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gate_t_pass_anthropic": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_gate_t_unassignable_lines_google": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gate_t_pass_google": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_gate_t_unassignable_lines_openai": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gate_t_pass_openai": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gate_t_pass": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_gate_t_content_usage_trajectories": 1.0,
+    "n_is_finished_parts_per_episode_max": {
+      "value": null,
+      "not_estimable": true
+    },
+    "harness_split_per_problem": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_censored_anthropic_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_censored_openai_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_cap_pileup": 0.0,
+    "n_cells_dropped_censored": 0.0,
+    "n_truncated_cells": 1.0,
+    "h1_null_p_signflip": 0.4375,
+    "n_omnibus_cells": 46.0,
+    "h1_omnibus_perm_p": 0.6972651367431628,
+    "n_friedman_blocks": 24.0,
+    "h1_friedman_p": 0.0787350652668626,
+    "n_h1_pairs": 24.0,
+    "n_h1_clusters": 8.0,
+    "h1_log_ratio_ao": -0.0905343872222675,
+    "h1_ratio_ao": 0.9134429225960742,
+    "h1_ci_low": -0.3417879735939642,
+    "h1_ci_high": 0.1607191991494292,
+    "h1_ci90_low": -0.2918431866525825,
+    "h1_ci90_high": 0.11077441220804751,
+    "h1_p": 0.42237829143374034,
+    "h1_method": 0.0,
+    "h1_shapiro_p": 0.3990578237663413,
+    "h1_max_abs_z": 1.5169383207680516,
+    "h1_log_ratio_ao_problem_mean": -0.09053438722226749,
+    "h1_log_ratio_ag": -0.05082789173667003,
+    "h1_ag_ci_low": -0.30895622272274553,
+    "h1_ag_ci_high": 0.2073004392494055,
+    "h1_ag_p": 0.655629463927542,
+    "h1_ag_method": 0.0,
+    "h1_ag_shapiro_p": 0.8153486257170848,
+    "h1_ag_max_abs_z": 1.7686036751841663,
+    "h1_ag_n_clusters": 8.0,
+    "h1_log_ratio_go": -0.007102617363446098,
+    "h1_go_ci_low": -0.3060940911054883,
+    "h1_go_ci_high": 0.29188885637859613,
+    "h1_go_p": 0.9567743117709104,
+    "h1_go_method": 0.0,
+    "h1_go_shapiro_p": 0.8785103382384076,
+    "h1_go_max_abs_z": 1.7796701040732439,
+    "h1_go_n_clusters": 8.0,
+    "h1_p_adj": 0.9567743117709103,
+    "h1_ag_p_adj": 0.9567743117709103,
+    "h1_go_p_adj": 0.9567743117709103,
+    "h1_p_holm": 1.0,
+    "h1_ag_p_holm": 1.0,
+    "h1_go_p_holm": 1.0,
+    "falsification_stat": 0.2918431866525825,
+    "h1_falsified": 1.0,
+    "h1_ao_dp_q25": -0.38164920884708525,
+    "h1_ao_dp_median": -0.12612578950662579,
+    "h1_ao_dp_q75": -0.0261818185826716,
+    "h1_ao_share_pos": 0.20833333333333334,
+    "h1_ao_mfp_log_ratio": -0.10885816374771168,
+    "h1_ao_mfp_ci_low": -0.3105364476686535,
+    "h1_ao_mfp_ci_high": -0.029322271630775165,
+    "h1_ao_mfp_p": 0.0078125,
+    "h1_ao_mfp_method": 1.0,
+    "h1_ao_mfp_n": 8.0,
+    "h1_ao_planning_log_ratio": -0.05079503788788506,
+    "h1_ao_planning_ci_low": -0.5539284311509627,
+    "h1_ao_planning_ci_high": 0.4523383553751925,
+    "h1_ao_planning_p": 0.8181561018672752,
+    "h1_ao_planning_method": 0.0,
+    "h1_ao_planning_n": 8.0,
+    "h1_ao_cd_log_ratio": -0.15001604398257756,
+    "h1_ao_cd_ci_low": -0.4985921646029927,
+    "h1_ao_cd_ci_high": 0.5772562415989347,
+    "h1_ao_cd_p": 0.25,
+    "h1_ao_cd_method": 1.0,
+    "h1_ao_cd_n": 8.0,
+    "h1_ag_mfp_log_ratio": 0.015623552111329375,
+    "h1_ag_mfp_ci_low": -0.06285451283823991,
+    "h1_ag_mfp_ci_high": 0.09410161706089866,
+    "h1_ag_mfp_p": 0.6521331082974526,
+    "h1_ag_mfp_method": 0.0,
+    "h1_ag_mfp_n": 8.0,
+    "h1_ag_planning_log_ratio": -0.5274077386261048,
+    "h1_ag_planning_ci_low": -1.2671186190005663,
+    "h1_ag_planning_ci_high": 0.21230314174835663,
+    "h1_ag_planning_p": 0.13566874567918774,
+    "h1_ag_planning_method": 0.0,
+    "h1_ag_planning_n": 8.0,
+    "h1_ag_cd_log_ratio": 0.35930051130476537,
+    "h1_ag_cd_ci_low": 0.14097006642237042,
+    "h1_ag_cd_ci_high": 0.5776309561871603,
+    "h1_ag_cd_p": 0.005964629163460448,
+    "h1_ag_cd_method": 0.0,
+    "h1_ag_cd_n": 8.0,
+    "h1_go_mfp_log_ratio": -0.1342483273662765,
+    "h1_go_mfp_ci_low": -0.27614575548372694,
+    "h1_go_mfp_ci_high": 0.007649100751173921,
+    "h1_go_mfp_p": 0.06033039025393684,
+    "h1_go_mfp_method": 0.0,
+    "h1_go_mfp_n": 8.0,
+    "h1_go_planning_log_ratio": 0.5479359446811514,
+    "h1_go_planning_ci_low": -0.050264172633037396,
+    "h1_go_planning_ci_high": 1.1461360619953402,
+    "h1_go_planning_p": 0.06701805592584915,
+    "h1_go_planning_method": 0.0,
+    "h1_go_planning_n": 8.0,
+    "h1_go_cd_log_ratio": -0.4349954694052131,
+    "h1_go_cd_ci_low": -0.9026084886922463,
+    "h1_go_cd_ci_high": 0.03261754988182014,
+    "h1_go_cd_p": 0.0637607575891548,
+    "h1_go_cd_method": 0.0,
+    "h1_go_cd_n": 8.0,
+    "h1_ao_mfp_p_adj": 0.03515625,
+    "h1_ao_planning_p_adj": 0.8181561018672752,
+    "h1_ao_cd_p_adj": 0.32142857142857145,
+    "h1_ag_mfp_p_adj": 0.7336497468346342,
+    "h1_ag_planning_p_adj": 0.20350311851878158,
+    "h1_ag_cd_p_adj": 0.03515625,
+    "h1_go_mfp_p_adj": 0.12063250066652849,
+    "h1_go_planning_p_adj": 0.12063250066652849,
+    "h1_go_cd_p_adj": 0.12063250066652849,
+    "h1_ao_va_log_ratio": -0.12649500549558845,
+    "h1_ao_va_ci_low": -0.500399248662273,
+    "h1_ao_va_ci_high": 0.24740923767109618,
+    "h1_ao_va_p": 0.45001755574780294,
+    "h1_ao_va_method": 0.0,
+    "h1_ao_va_n": 8.0,
+    "h1_ao_vr_log_ratio": -0.03524908689701084,
+    "h1_ao_vr_ci_low": -0.381154806620712,
+    "h1_ao_vr_ci_high": 0.3106566328266903,
+    "h1_ao_vr_p": 0.8164885692843401,
+    "h1_ao_vr_method": 0.0,
+    "h1_ao_vr_n": 8.0,
+    "h1_ag_va_log_ratio": 0.2034271886940987,
+    "h1_ag_va_ci_low": 0.01759784461229294,
+    "h1_ag_va_ci_high": 0.38925653277590444,
+    "h1_ag_va_p": 0.0360206942567092,
+    "h1_ag_va_method": 0.0,
+    "h1_ag_va_n": 8.0,
+    "h1_ag_vr_log_ratio": -0.3152560027420315,
+    "h1_ag_vr_ci_low": -0.7320965818229316,
+    "h1_ag_vr_ci_high": 0.10158457633886853,
+    "h1_ag_vr_p": 0.11685730812846339,
+    "h1_ag_vr_method": 0.0,
+    "h1_ag_vr_n": 8.0,
+    "h1_go_va_log_ratio": -0.3655025021129359,
+    "h1_go_va_ci_low": -0.6952342301498989,
+    "h1_go_va_ci_high": -0.035770774075972844,
+    "h1_go_va_p": 0.034351740565546574,
+    "h1_go_va_method": 0.0,
+    "h1_go_va_n": 8.0,
+    "h1_go_vr_log_ratio": 0.3164080027813053,
+    "h1_go_vr_ci_low": -0.0981948101155084,
+    "h1_go_vr_ci_high": 0.731010815678119,
+    "h1_go_vr_p": 0.11411599993127142,
+    "h1_go_vr_method": 0.0,
+    "h1_go_vr_n": 8.0,
+    "h1_ao_va_p_adj": 0.5400210668973635,
+    "h1_ao_vr_p_adj": 0.8164885692843401,
+    "h1_ag_va_p_adj": 0.1080620827701276,
+    "h1_ag_vr_p_adj": 0.17528596219269507,
+    "h1_go_va_p_adj": 0.1080620827701276,
+    "h1_go_vr_p_adj": 0.17528596219269507,
+    "h1_ao_het_type_p": 0.6065306597126334,
+    "h1_ao_het_type_method": 1.0,
+    "h1_ao_het_type_shapiro_p": 0.033040015500308786,
+    "h1_ao_het_type_sphericity_ratio": 1.8185274239408868,
+    "h1_ao_het_variant_p": 0.681006532248938,
+    "h1_ao_het_variant_method": 0.0,
+    "h3_ao_var_diff": -0.09122000879096813,
+    "h3_ao_var_diff_ci90_low": -0.4943287491483076,
+    "h3_ao_var_diff_ci90_high": 0.3118887315663713,
+    "h3_ao_var_diff_ci_low": -0.5943401754164641,
+    "h3_ao_var_diff_ci_high": 0.4119001578345278,
+    "h3_ao_n_clusters": 8.0,
+    "h3_ao_holds": 0.0,
+    "h1_ag_het_type_p": 0.09301448921066348,
+    "h1_ag_het_type_method": 1.0,
+    "h1_ag_het_type_shapiro_p": 0.6953396166467604,
+    "h1_ag_het_type_sphericity_ratio": 10.405649298819672,
+    "h1_ag_het_variant_p": 0.01232490831144945,
+    "h1_ag_het_variant_method": 0.0,
+    "h3_ag_var_diff": 0.547671633245701,
+    "h3_ag_var_diff_ci90_low": 0.23753012321339007,
+    "h3_ag_var_diff_ci90_high": 0.857813143278012,
+    "h3_ag_var_diff_ci_low": 0.16058390087200575,
+    "h3_ag_var_diff_ci_high": 0.9347593656193962,
+    "h3_ag_n_clusters": 8.0,
+    "h3_ag_holds": 0.0,
+    "h1_go_het_type_p": 0.02075433787369974,
+    "h1_go_het_type_method": 1.0,
+    "h1_go_het_type_shapiro_p": 0.03566248792547748,
+    "h1_go_het_type_sphericity_ratio": 1.3331015130203827,
+    "h1_go_het_variant_p": 0.0045581438492807574,
+    "h1_go_het_variant_method": 0.0,
+    "h3_go_var_diff": -0.6601057890426891,
+    "h3_go_var_diff_ci90_low": -0.9649427324925846,
+    "h3_go_var_diff_ci90_high": -0.3552688455927937,
+    "h3_go_var_diff_ci_low": -1.0405728899201407,
+    "h3_go_var_diff_ci_high": -0.2796386881652376,
+    "h3_go_n_clusters": 8.0,
+    "h3_go_holds": 0.0,
+    "h1_ao_het_type_p_adj": 0.6810065322489379,
+    "h1_ao_het_variant_p_adj": 0.6810065322489379,
+    "h1_ag_het_type_p_adj": 0.13952173381599522,
+    "h1_ag_het_variant_p_adj": 0.03697472493434835,
+    "h1_go_het_type_p_adj": 0.04150867574739948,
+    "h1_go_het_variant_p_adj": 0.027348863095684545,
+    "h1_het_p_adj_max": 0.6810065322489379,
+    "rep_n_pairs": 23.0,
+    "rep_rms_log": 0.33689965449751563,
+    "rep_rms_log_ci_low": 0.26184298925838007,
+    "rep_rms_log_ci_high": 0.47258956547446024,
+    "rep_rms_log_anthropic": 0.28886784471014226,
+    "rep_rms_log_google": 0.2461520463808486,
+    "rep_rms_log_openai": 0.4564221076486179,
+    "noise_floor_hw_pooled": 0.09530946204487596,
+    "noise_floor_hw_type": 0.16508083070378266,
+    "noise_floor_hw_variant": 0.13478793384634732,
+    "artefact_coverage_differs": {
+      "value": null,
+      "not_estimable": true
+    },
+    "harness_n_traj_anthropic_va": 24.0,
+    "harness_actions_total_anthropic_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "act_per_asst_anthropic_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "harness_n_traj_openai_va": 24.0,
+    "harness_actions_total_openai_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "act_per_asst_openai_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "act_total_log_ratio_ao_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "asst_total_log_ratio_ao_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "act_ratio_ao_va": {
+      "value": null,
+      "not_estimable": true
+    },
+    "artefact_flag": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_n_problems_left_out_zero_actions": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_n_clusters": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_log_act_per_asst_ao": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_ci90_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_ci90_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_method": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h4_holds": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_reward_types": {
+      "value": null,
+      "not_estimable": true
+    },
+    "reward_tie_threshold": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_anthropic_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_google_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_openai_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_anthropic_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_google_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_openai_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_anthropic_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_google_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "loto_reward_openai_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "n_h2_stable_types": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_log_ratio_ws_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_mfp_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_mfp_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_mfp_p": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_log_ratio_ws_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_planning_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_planning_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_planning_p": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_log_ratio_ws_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_cd_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_cd_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_cd_p": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_log_ratio_ws": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_p": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_mfp_p_adj": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_planning_p_adj": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_cd_p_adj": {
+      "value": null,
+      "not_estimable": true
+    },
+    "h2_p_adj": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ao_reward": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ao_reward_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ao_reward_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ao_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ao_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ao_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ag_reward": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ag_reward_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ag_reward_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ag_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ag_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_ag_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_go_reward": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_go_reward_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_go_reward_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_go_mfp": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_go_planning": {
+      "value": null,
+      "not_estimable": true
+    },
+    "gap_go_cd": {
+      "value": null,
+      "not_estimable": true
+    },
+    "t_log_ratio_ao_tokens": {
+      "value": null,
+      "not_estimable": true
+    },
+    "t_ci_low": {
+      "value": null,
+      "not_estimable": true
+    },
+    "t_ci_high": {
+      "value": null,
+      "not_estimable": true
+    },
+    "cost_median_anthropic": {
+      "value": null,
+      "not_estimable": true
+    },
+    "cost_median_google": {
+      "value": null,
+      "not_estimable": true
+    },
+    "cost_median_openai": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_mixedlm_ao": -0.07998248098852286,
+    "rob_mixedlm_ao_ci_low": -0.3095257974426481,
+    "rob_mixedlm_ao_ci_high": 0.1495608354656024,
+    "rob_mixedlm_converged": 1.0,
+    "rob_log1p_ao": -0.007691824871994768,
+    "rob_no_trunc_ag": -0.3152560027420315,
+    "rob_no_trunc_go": 0.3164080027813053,
+    "rob_no_censored_ao": -0.0905343872222675,
+    "rob_no_censored_per_problem_known": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_problem_cluster_ao_ci_low": -0.2931293273272488,
+    "rob_problem_cluster_ao_ci_high": 0.11206055288271381,
+    "rob_chars_log_ratio_ao": 1.905630306959592,
+    "rob_http_log_ratio_ao": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_n_runs": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_n_hosts": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_lines_per_asst_anthropic": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_retries_anthropic": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_lines_per_asst_google": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_retries_google": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_lines_per_asst_openai": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_http_retries_openai": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_actions_json_cells": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_actions_json_log_ratio_ao": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_actions_json_rho_anthropic": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_actions_json_rho_google": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_actions_json_rho_openai": {
+      "value": null,
+      "not_estimable": true
+    },
+    "rob_nonmfp_ao_var_diff": -0.05612167833430745,
+    "rob_nonturn_ao": -0.07815011398589108,
+    "rob_nonturn_ag": -0.0465228119385923,
+    "rob_nonturn_go": -0.0004004693070061155
+  }
+}

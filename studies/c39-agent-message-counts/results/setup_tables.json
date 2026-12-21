@@ -1,0 +1,2126 @@
+{
+ "stem_role_counts": {
+  "assistant|assistant": 10773,
+  "user|user": 10773
+ },
+ "variants": {
+  "va": "new_system_prompt",
+  "vr": "new_system_prompt_refined",
+  "not_analysed": [
+   "prompt_with_tutorial"
+  ],
+  "rows_per_variant": {
+   "prompt_with_tutorial": 7566,
+   "new_system_prompt": 7426,
+   "new_system_prompt_refined": 6554
+  }
+ },
+ "model_per_vendor": {
+  "anthropic": "claude-sonnet-4",
+  "google": "gemini-2.5-pro",
+  "openai": "o3"
+ },
+ "multi_file_trajectories": [],
+ "cell_table": [
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 32.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 28.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 74.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 34.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 494.0,
+   "nonturn": 2.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 40.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 126.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 24.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 19.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 86.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 26.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 29.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 54.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 35.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 13.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 35.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 37.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 59.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 31.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 46.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 19.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 44.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 19.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 17.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 154.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 18.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 127.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 24.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 14.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 88.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 33.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 32.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 58.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 33.0,
+   "nonturn": 2.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 48.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 16.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 41.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 36.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 14.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 58.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 29.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 25.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 86.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 43.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 44.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 73.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 25.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 325.0,
+   "nonturn": 18.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 22.0,
+   "nonturn": 6.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 94.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 26.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 79.0,
+   "nonturn": 3.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 32.0,
+   "nonturn": 2.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 80.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 35.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 39.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 51.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 69.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 32.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 19.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 73.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 19.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 32.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 27.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 28.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 132.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 27.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 25.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 96.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 36.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 42.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 69.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 50.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 27.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 10.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 18.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 14.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 12.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 54.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 8.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 34.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 24.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 17.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 29.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 21.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 23.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 40.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 14.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 153.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 24.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 26.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 87.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 38.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 38.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 64.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 36.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 105.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 301.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 12.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 67.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 24.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 190.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 31.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 34.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 36.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 43.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 44.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 97.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 32.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 23.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 24.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 145.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 36.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 23.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 93.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 38.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 57.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 73.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 41.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 16.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 29.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 8.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 13.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 12.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "new_system_prompt_refined",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 3.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 319.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 42.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 22.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 57.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 137.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 33.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 27.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 96.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 37.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 40.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 54.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 38.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 26.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 13.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 28.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 34.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 19.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 21.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 69.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "anthropic",
+   "model": "claude-sonnet-4",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 26.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 91.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 15.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 42.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 490.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 13.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 18.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/27VWC/mfp",
+   "run": "mfp",
+   "S": 130.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 27.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 20.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 103.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 27.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 35.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 68.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 35.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 58.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 17.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 37.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 39.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 21.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/NTQ4Y/planning",
+   "run": "planning",
+   "S": 26.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 38.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "google",
+   "model": "gemini-2.5-pro",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 18.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/27VWC/cd",
+   "run": "cd",
+   "S": 47.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/4CKC2/cd",
+   "run": "cd",
+   "S": 24.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/4T8TR/cd",
+   "run": "cd",
+   "S": 31.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/B8AKZ/cd",
+   "run": "cd",
+   "S": 99.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/KFQYT/cd",
+   "run": "cd",
+   "S": 57.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/NTQ4Y/cd",
+   "run": "cd",
+   "S": 33.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/QDHS3/cd",
+   "run": "cd",
+   "S": 54.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "cd/logs/S2KT7/cd",
+   "run": "cd",
+   "S": 79.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/4CKC2/mfp",
+   "run": "mfp",
+   "S": 30.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/4T8TR/mfp",
+   "run": "mfp",
+   "S": 29.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/B8AKZ/mfp",
+   "run": "mfp",
+   "S": 106.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/KFQYT/mfp",
+   "run": "mfp",
+   "S": 52.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/NTQ4Y/mfp",
+   "run": "mfp",
+   "S": 41.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/QDHS3/mfp",
+   "run": "mfp",
+   "S": 69.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "mfp/logs/S2KT7/mfp",
+   "run": "mfp",
+   "S": 46.0,
+   "nonturn": 2.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/27VWC/planning",
+   "run": "planning",
+   "S": 87.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/4CKC2/planning",
+   "run": "planning",
+   "S": 55.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/4T8TR/planning",
+   "run": "planning",
+   "S": 41.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/B8AKZ/planning",
+   "run": "planning",
+   "S": 49.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/KFQYT/planning",
+   "run": "planning",
+   "S": 97.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/QDHS3/planning",
+   "run": "planning",
+   "S": 49.0,
+   "nonturn": 0.0,
+   "nfiles": 1
+  },
+  {
+   "variant": "prompt_with_tutorial",
+   "vendor": "openai",
+   "model": "o3",
+   "problem": "planning/logs/S2KT7/planning",
+   "run": "planning",
+   "S": 40.0,
+   "nonturn": 1.0,
+   "nfiles": 1
+  }
+ ],
+ "mfp_hashes": {
+  "new_system_prompt_mfp.txt": "89d90a48",
+  "new_system_prompt_refined_mfp.txt": "89d90a48"
+ },
+ "results_files": [],
+ "server_logs": [],
+ "truncated_cells": [
+  "google|va"
+ ],
+ "http_hosts": []
+}

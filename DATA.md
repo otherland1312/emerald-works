@@ -7,16 +7,18 @@
 |---|---|---|---|
 | B20 | Rutledge, Risky decision and happiness task (The Great Brain Experiment smartphone app), version 4 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | B22 | Same deposit as B20 (also Dryad doi 10.5061/dryad.prr4xgxkk) | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
+| B33 | Same deposit as B20 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | Q04 | Econographics replication data (YouGov, one wave), version 1 | [Harvard Dataverse, doi 10.7910/DVN/IGVOFO](https://doi.org/10.7910/DVN/IGVOFO) | CC0 1.0 |
+| C39 | Anonymous, AutumnBench Experiments, version 3 (agent message histories) | [Zenodo, doi 10.5281/zenodo.17728515](https://doi.org/10.5281/zenodo.17728515) | CC BY 4.0 |
 | C40 | Own test items, made by a script with fixed seeds (no outside data, no human data) | [`gen_items_main.py`](studies/c40-agent-names/code/gen_items_main.py) | Items CC BY 4.0, code MIT |
 
 ## The GBE deposit
 
-The deposit is public under CC0. It uses anonymous sequential ids. It also has a file with depression questionnaire data (`depData`). B20 and B22 do not use that file. We give no legal opinion on the data protection status of the deposit.
+The deposit is public under CC0. It uses anonymous sequential ids. It also has a file with depression questionnaire data (`depData`). B20, B22 and B33 do not use that file. We give no legal opinion on the data protection status of the deposit.
 
-## Exploration and confirmation split (B20 and B22)
+## Exploration and confirmation split (B20, B22 and B33)
 
-The pipeline split the ids once, at random, 60 to 40. The exploration part has 28,386 ids. The confirmation part has 18,681 ids. B20 and B22 used only the exploration part. B22 split the exploration ids again, by a fixed hash, into training ids and test ids.
+The pipeline split the ids once, at random, 60 to 40. The exploration part has 28,386 ids. The confirmation part has 18,681 ids. B20, B22 and B33 used only the exploration part. B22 and B33 split the exploration ids again, by a fixed hash, into training ids and test ids. B33 has its own validity rules and hash split, so its test set (14,171 devices) differs from the B22 test set (10,159 ids).
 
 > [!WARNING]
 > The confirmation data is public in the deposit. It is sealed only inside our pipeline. We will publish the split when we run the confirmation test. Until then, a run on the full deposit gives different numbers.
@@ -33,6 +35,10 @@ The pipeline split the persons once, at random, 60 to 40, into an exploration pa
 ## The C40 items
 
 C40 uses no outside data. A script makes all items and computes every answer in code. The items are test items for analysis only. The item files are not in this repo. The script makes them again with the sha256 hashes in the C40 plan. The public copy cannot repeat the overlap check against the pilot items, because those items are not in this repo. The raw call records with the model outputs are not in this repo.
+
+## The AutumnBench Experiments deposit (C39)
+
+The deposit is public under CC BY 4.0. Zenodo lists the creator as "Anonymous". It holds message histories of AI agent runs and their prompt variants. It contains no human players. C39 read only a table of message records that the pipeline made from the deposit. It did not read the result files, the server logs or the action files. C39 used all 24 problems, so there is no confirmation part.
 
 ## Rules for use
 
@@ -75,6 +81,28 @@ C40 uses no outside data. A script makes all items and computes every answer in 
 
 > [!NOTE]
 > The script draws the 200-person pilot from the persons in the table. With the full deposit, it draws a different pilot.
+
+## Run the B33 scripts
+
+1. Get `subjData.tsv` as for B20. The scripts expect it at `/data/gbe-risk-happiness/subjData.tsv`. It has only the exploration ids.
+2. Get `code/vocabulary.csv`. The analysis script expects it at `/job/vocabulary.csv`.
+3. In `code/analysis.py`, set `TABLE` and `VOCAB` near the top to your copies. In `code/rederive.py`, change `ROOT`.
+4. Set the environment variable `FACTORY_SANDBOX_S` to a time budget in seconds. The analysis script stops if it is not set. `rederive.py` uses 1800 seconds if it is not set. The refit runs are long and use several processes.
+5. Keep `code/factoryplot.py` next to the scripts. The scripts write results and figures to `/out/`. To keep checkpoints and allow a resume, set `FACTORY_CKPT=/ckpt` and `FACTORY_CKPT_RUN` to a run name.
+6. Run `analysis.py`, then `rederive.py`. Both write `/out/results.json`, so copy it away between the two runs.
+
+> [!NOTE]
+> Until the split is public, you cannot reproduce the numbers exactly. A run on the full deposit mixes in the held-back ids.
+
+## Run the C39 scripts
+
+1. Get the deposit from Zenodo. The scripts expect a table of message records at `/data/autumnbench-experiments/records.tsv`. The pipeline made this table from the deposit. The table is not in this repo.
+2. Get `code/vocabulary.csv`. The analysis script expects it at `/job/vocabulary.csv`.
+3. In `code/analysis.py`, set `DATA_ROOT` and `VOCAB` near the top. In `code/rederive.py`, change `ROOT`.
+4. Keep `code/factoryplot.py` next to the scripts. Run `analysis.py`, then `rederive.py`. Both write `/out/results.json`, so copy it away between the two runs. The folder `/out/` is fixed in `code/factoryplot.py`.
+
+> [!NOTE]
+> Without the pipeline's records table you must build it from the deposit first. The column names are in `code/vocabulary.csv`. `analysis.py` stops if the table does not have exactly 21,546 rows (`EXPECTED_ROWS`). To get the published numbers, put only `records.tsv` under the data folder. If raw deposit files are there too, the scripts run extra checks and the numbers change.
 
 ## Run the C40 scripts
 
