@@ -1,5 +1,8 @@
 # Stability of rating level and feedback weight across repeated plays of the GBE happiness task: an exploratory report
 
+> [!NOTE]
+> Editor's note: "blind re-derivation" in this record means a second script written from the plan. It is a code check, not a blind or independent replication. See [METHOD.md](../../METHOD.md) step 5.
+
 ## Summary
 
 *Exploratory work under the carried gate (D-037): 14 of 139 key numbers are not confirmed by the blind re-derivation (14 differ, 0 not re-derived). Each is labelled where it is cited.*

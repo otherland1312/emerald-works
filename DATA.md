@@ -25,7 +25,7 @@ The pipeline split the ids once, at random, 60 to 40. The exploration part has 2
 
 ## The Econographics deposit (Q04)
 
-The deposit is public under CC0. YouGov collected the data in one wave. The pipeline did not check the YouGov contract terms. Read the terms tab on Dataverse before any product use. We give no legal opinion on the data protection status of the deposit.
+The deposit is public under CC0. YouGov collected the data in one wave. The pipeline did not check the YouGov contract terms. Read the terms tab on Dataverse before any use beyond research. We give no legal opinion on the data protection status of the deposit.
 
 The pipeline split the persons once, at random, 60 to 40, into an exploration part and a confirmation part. A first split was withdrawn. The data file wrote the person id (caseid) in scientific notation, so the same persons were in both parts. The pipeline replaced the split, and no agent read the first split. Q04 used only a pilot of 200 persons from the exploration part. The confirmation part stays locked. The pipeline has not used it.
 
@@ -48,7 +48,7 @@ The deposit is public under CC BY 4.0. Zenodo lists the creator as "Anonymous". 
 ## Run the B20 scripts
 
 1. Get `subjData.tsv`. The pipeline converted this table from the `subjData` structure in the deposit. It has only the exploration ids. The scripts expect it at `/data/gbe-risk-happiness/subjData.tsv`.
-2. Get `vocabulary.csv`. The scripts expect it at `/job/vocabulary.csv`.
+2. Get `vocabulary.csv` from `code/vocabulary.csv`. The scripts expect it at `/job/vocabulary.csv`.
 3. In `code/analysis.py`, set `DATA_PATH` and `VOCAB_PATH` at the top to your copies.
 4. `code/rederive.py` has the data folder in its code. Change it there too.
 5. Set the environment variable `FACTORY_SANDBOX_S` to a time budget in seconds, for example `21600`.

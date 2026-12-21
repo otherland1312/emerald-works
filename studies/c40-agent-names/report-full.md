@@ -146,8 +146,8 @@ Total against the 250 USD cap: 206.68 USD. The cap was never close. The run ende
 
 ## Files
 
-- Plan: `docs/factory/c40_main/PLAN.md` (sha256 in `PLAN.sha256`)
-- Code: `docs/factory/c40_main/gen_items_main.py`, `run_c40_main.py`, `analyze_c40_main.py`
-- Items: `docs/factory/c40_main/items_main_{a,b,c}.json`, calibration items `items_cal*_*.json`
-- Results: `docs/factory/c40_main/results.md` and `results.json`
+- Plan: [`plan/`](plan/) in this folder (the sha256 file is not in this repo)
+- Code: [`code/`](code/) in this folder (`gen_items_main.py`, `run_c40_main.py`, `analyze_c40_main.py`)
+- Items: not in this repo. `code/gen_items_main.py` makes them again from fixed seeds.
+- Results: [`results/`](results/) in this folder
 - Raw calls: [operational detail removed]

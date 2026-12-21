@@ -1,5 +1,8 @@
 # Cross-family person factors and switch rows in price lists: an exploratory pilot benchmark
 
+> [!NOTE]
+> Editor's note: "blind re-derivation" in this record means a second script written from the plan. It is a code check, not a blind or independent replication. See [METHOD.md](../../METHOD.md) step 5.
+
 ## Summary
 
 *Exploratory work under the carried gate (D-037): 121 of 253 key numbers are not confirmed by the blind re-derivation (17 differ, 104 not re-derived). Each is labelled where it is cited.*

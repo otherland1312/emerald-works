@@ -14,6 +14,9 @@ The Research Factory is the AI pipeline that makes each study. A study goes thro
 | 8. Confirmation | The pipeline tests the main predictions once, with fixed rules, on the sealed part. |
 
 > [!NOTE]
+> C39 used all 24 problems of its deposit, so it has no confirmation part.
+
+> [!NOTE]
 > C40 is a controlled experiment with live model calls, not a study of a data deposit. It ran as a direct script outside the pipeline sandbox. It had no data split, no re-check script and no interpretation rounds. Its SUMMARY lists these limits.
 
 > [!NOTE]
@@ -49,9 +52,10 @@ The full reports are pipeline records. They use these terms.
 | Term | Meaning |
 |---|---|
 | Card | The study question and its scope. |
+| Lab | A group of studies on one theme. Lab B studies human behaviour (mood and choices). Lab C studies AI agents. |
 | Lab head | The AI role that plans a group of studies and asks the PI for decisions. |
 | Critic | The AI role that reviews each step. It can ask for a revision (REVISE). |
-| Builder | The person who maintains the pipeline code for the PI. |
+| Builder | The AI coding sessions that maintain the pipeline code for the PI. The PI reviews and accepts their changes. |
 | D-numbers, decision numbers | Entries in the pipeline decision log. |
 | Run ids (`r2026...`) | One sandbox run each. They link the record to the pipeline log. |
 | Re-derivation | The re-check script of step 5. |

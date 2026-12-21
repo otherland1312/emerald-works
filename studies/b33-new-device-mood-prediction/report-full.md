@@ -1,5 +1,8 @@
 # Individual versus population prediction of the next happiness rating for new devices in an open smartphone risk task
 
+> [!NOTE]
+> Editor's note: "blind re-derivation" in this record means a second script written from the plan. It is a code check, not a blind or independent replication. See [METHOD.md](../../METHOD.md) step 5.
+
 ## Summary
 
 *Exploratory work under the carried gate (D-037): 220 of 235 key numbers are not confirmed by the blind re-derivation (90 differ, 130 not re-derived). Each is labelled where it is cited.*

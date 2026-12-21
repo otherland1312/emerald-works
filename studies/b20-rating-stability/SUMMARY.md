@@ -29,8 +29,9 @@
 > - **Simulation calibration fault.** Our plain test finds play-to-play change in most simulated runs that have no real change. Every simulation-based check in the report uses this code. Thus the size of those caveats is also uncertain.
 > - **The re-check is a code check, not a replication.** A second script computed the main numbers again. The two scripts aligned their choices over several rounds. They also appear to share random draws. 125 of 139 key numbers match. Most of the 14 others are counts that differ by one play.
 > - **Some rules were set while results were visible.** The last change to the plan was on 4 Nov 2026. We fixed the validity rule and the calibrated tests later, in fix rounds after we saw results. The full report lists every deviation from the plan.
-> - **Mixed time spans.** Most back-to-back plays were on the same day. But about 4 in 10 of the pairs behind the ICC are more than two weeks apart. The model does not separate the two. Over more than two weeks, the correlation is lower (0.30).
+> - **Mixed time spans.** Most back-to-back plays were on the same day. But about 4 in 10 of the pairs behind the ICC are two weeks or more apart. The model does not separate the two. Over more than two weeks, the correlation is lower (0.30).
 > - **What an id is.** The deposit does not say if an id is one person, one install or one device.
+> - **Lower match counts in the full record.** Some critic lines in `report-full.md` give lower match counts, such as 36 of 139. These lines come from earlier pilot rounds on 200 ids. The final re-check matches 125 of 139.
 
 ## Next step
 

@@ -3,7 +3,7 @@
 **For a new id in the phone game, how much do individual happiness models gain over population models in predicting the next mood rating?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)
-![evidence: moderate for 6 of 8 predictions, weak for dynamics and calibration](https://img.shields.io/badge/evidence-moderate%20for%206%20of%208%2C%20weak%20for%20dynamics%20and%20calibration-yellow)
+![evidence: moderate for 6 of 8 rows, weak for dynamics and calibration](https://img.shields.io/badge/evidence-moderate%20for%206%20of%208%20rows%2C%20weak%20for%20dynamics%20and%20calibration-yellow)
 ![confirmation: not started](https://img.shields.io/badge/confirmation-not%20started-blue)
 
 ## In short

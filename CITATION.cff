@@ -4,6 +4,8 @@ title: "Emerald Works: empirical studies run by an AI research pipeline"
 authors:
   - name: "PI"
 repository-code: "https://github.com/otherland1312/emerald-works"
-license: MIT
-date-released: 2026-11-12
-version: 0.1.0
+license:
+  - MIT
+  - CC-BY-4.0
+date-released: 2026-12-21
+version: 0.2.0

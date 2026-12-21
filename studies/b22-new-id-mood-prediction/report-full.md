@@ -1,5 +1,8 @@
 # Individual versus population prediction of momentary happiness for new ids in the Great Brain Experiment task
 
+> [!NOTE]
+> Editor's note: "blind re-derivation" in this record means a second script written from the plan. It is a code check, not a blind or independent replication. See [METHOD.md](../../METHOD.md) step 5.
+
 ## Summary
 
 *Exploratory work under the carried gate (D-037): 65 of 512 key numbers are not confirmed by the blind re-derivation (63 differ, 2 not re-derived). Each is labelled where it is cited.*
@@ -449,7 +452,7 @@ Re-derivation attempts:
 
 - Section 12: 'Steps as separate script runs ... Step 0a writes compute_level to analysis/results/step0_dryrun.json ... every later step reads it from there'; 'If a real step still exceeds 1800 s at that level, the level goes up by one': The factory asks for one script, and the sandbox can write only /out and /ckpt. So the steps are checkpointed units of one resumable script. compute_level is fixed inside the script from the full-size S0 level-0 timings, using the plan's projection rules and the 0.8 cap. The timings are stored in /ckpt, so the level stays the same on resume. Step 4 time is projected as 10 times the timed S0 bootstrap summary. The rule 'raise the level if a real step exceeds 1800 s' cannot be applied, because a unit that overruns is killed. Units are sized well below that.
 - Section 10: age bands 'age18to29 ... age60plus from age': The column facts show age is a category code from 1 to 7, not years. The PDF that defines the codes has not been extracted. The script uses 1,2 -> 18to29; 3 -> 30to39; 4 -> 40to49; 5 -> 50to59; 6,7 -> 60plus [unverified, assumed GBE bands 18-24, 25-29, 30-39, 40-49, 50-59, 60-69, 70+]. If age turns out to be in years, the script uses the year cut-offs as planned. Both readings are written to /out/data_checks.json.
-- Values the plan defines as NaN: merged group slots, a Cochran Q that is not run, falsification_k_first 'NaN if none': factoryplot.results accepts only finite values. These cases are written as the sentinel -999. Each group slot also gets an n_heldout_<slot> count, so the sentinel can be read correctly.
+- Values the plan defines as NaN: merged group slots, a Cochran Q that is not run, falsification_k_first 'NaN if none': factoryplot.results accepts only finite values. These cases are written as the sentinel -999. Each group slot also gets an n_heldout_`<slot>` count, so the sentinel can be read correctly.
 - Section 7 and default 17: the permutation null 'runs in step 0b for S0d, S1d and S1d_half too': No reported number depends on it, because H5 does not use E. It was skipped to save sandbox time. The S0d, S1d and S1d_half runs fit H (needed for gamma_star and the sigma grid) and score H0s, H0sd and H0sd_w only.
 - Section 11 synthetic data details not fixed by the plan: These choices were made from the plan and the README only, before any result:
 - Synthetic ratings are clipped to [0, 1] and rounded to 0.001, so the r rule gives r = 0.001.

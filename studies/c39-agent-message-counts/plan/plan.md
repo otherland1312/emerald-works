@@ -152,7 +152,7 @@ Only anthropic and openai in `va` have `action_took` [V units note].
 - R4: drop censored and cap pile-up trajectories; recompute ao pooled.
 - R5: problem as the unit (24, t with 23 df) instead of environment clusters; point = `h1_log_ratio_ao_problem_mean`.
 - R6: visible text proxy: sum of character lengths of `content` over the step rows, ao log ratio. Labelled "visible text proxy, reasoning exposure differs by vendor, not cost". It never stands in for billed tokens or cost and stays out of the price branch.
-- R7: HTTP request-line count per run (stage 5 lead: lines matching the shape "<word> Request: <METHOD> <scheme>://<host>" [unverified shape reading]), host names, and lines per assistant row per vendor; ao run-level ratio. Retries per vendor = request lines minus assistant rows, per run.
+- R7: HTTP request-line count per run (stage 5 lead: lines matching the shape "`<word>` Request: `<METHOD>` `<scheme>`://`<host>`" [unverified shape reading]), host names, and lines per assistant row per vendor; ao run-level ratio. Retries per vendor = request lines minus assistant rows, per run.
 - R8: `actions.json` entries per trajectory, if the member exists for all six vendor x variant cells; ao pooled log ratio and Spearman rho with S per vendor. If missing anywhere, "not available" for that cell.
 - R9: variant agreement restricted to non-MFP types.
 - R10: drop non-turn assistant rows (section 1.3a) and recompute pooled ao, ag and go on `assistant_rows_turn`.
