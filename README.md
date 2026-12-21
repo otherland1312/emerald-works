@@ -35,7 +35,7 @@ These studies test how AI agents and teams of agents behave.
 |---|---|---|
 | C41 | Does the format or the content of handovers help a team of AI agents? | Pilots and a first test run done. The main study waits for the PI. |
 | C43 | For which problems does a weaker model with more effort beat a stronger model with less effort? | New. Plan and pilot in work. |
-| C44 | At what point should an AI agent compact its context? Follow-up to the C42 pilot. | New. Plan and pilot in work. |
+| C44 | At what point should an AI agent compact its context? Follow-up to the C42 pilot. | Plan reviewed. The pilot run passed. The main study (250 trials) waits for the PI. |
 
 ### Human behaviour studies (Lab B and Q04)
 
@@ -80,7 +80,7 @@ See Runs below for every study, including stopped ones.
 | C41 | Does the format or the content of handovers help a team of AI agents? | Pilots done. The first test run of the main study passed. The main study waits for the PI. |
 | C42 | When should an AI agent compact its context? | Pilot done. Follow-up is C44. |
 | C43 | For which problems does a weaker model with more effort beat a stronger model with less effort? | Plan and pilot in work. |
-| C44 | Follow-up to C42: at what point should an AI agent compact its context? | Plan and pilot in work. |
+| C44 | Follow-up to C42: at what point should an AI agent compact its context? | Pilot run passed. The main study waits for the PI. |
 
 **Human behaviour studies (Lab B and Q04)**
 
