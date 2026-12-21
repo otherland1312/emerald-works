@@ -48,6 +48,12 @@ These studies use open data on mood ratings and choices of people.
 | **Individual models predict the next mood rating better than population models (0.62 nats per rating).** | [B22](studies/b22-new-id-mood-prediction/SUMMARY.md) | For a new id in the phone game, how much do individual happiness models gain over population models when they predict the next mood rating? | The individual model beats its population model by 0.62 nats per rating (95% CI 0.60 to 0.63). It also beats a rule that expects the last rating again, by 0.41. The gain grows with ratings seen. It can come from slider habits, not mood. Up to 0.57 of test ids share a profile with a training id. | Exploratory. The pipeline rates 6 of 8 prediction rows as moderate evidence (one of them a failed prediction), weak for dynamics and calibration. Confirmation not started. |
 | **The individual model beats the population model (0.62 to 0.64 nats per rating), but most of the gain is each device's rating level and spread, and the re-check confirms few numbers.** | [B33](studies/b33-new-device-mood-prediction/SUMMARY.md) | For a new device in the phone game, how much does an individual happiness model gain over a population model, and are its predictions calibrated? | Same deposit and a similar question as B22, so not an independent check. The individual model beats the population model (widened 95% interval 0.62 to 0.64 nats per rating). A model with only an individual level and spread carries 0.84 of the gain. The calibration checks are inconclusive. 220 of 235 key numbers are not confirmed by the re-check. Most of these tags come from a re-check on a different sample. | Exploratory. Weak evidence. Confirmation not started. |
 
+**In progress.** This study runs now. It has no results yet.
+
+| Study | Question | Stage |
+|---|---|---|
+| B36 | Does a learned person state predict the next mood rating better than the individual model of B22? | Analysis done. One re-check round of the main numbers is next. |
+
 See Runs below for every study, including stopped ones.
 
 > [!WARNING]
