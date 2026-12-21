@@ -28,6 +28,15 @@ These studies test how AI agents and teams of agents behave.
 | **claude-sonnet-4 and o3 wrote message counts within a factor of 1.5 of each other, averaged over two prompt variants (log ratio -0.09, 90% CI -0.29 to 0.11).** | [C39](studies/c39-agent-message-counts/SUMMARY.md) | On the same benchmark problems, do AI agents from different vendors write different numbers of messages? | The card asked about tokens and cost, but only message records could be read. On 24 AutumnBench problems, claude-sonnet-4 and o3 lie within the planned bound of a factor of 1.5. For the pairs with Gemini, the two prompt variants do not agree. A message count is not effort, tokens or cost. All 24 problems were used, so there is no holdout. | Exploratory. Weak evidence. Confirmation needs new data. |
 | **A change of agent names showed no clear effect (0 of 22 contrasts).** | [C40](studies/c40-agent-names/SUMMARY.md) | If only the names of AI agents change and their role texts stay the same, do accuracy, critique and deference change? | No contrast shows a difference after Holm correction (0 of 22). An authority label ("Zeus") did not raise deference (-0.6 points, 95% CI -3.9 to 2.5). Two deference contrasts are equivalent within 5 points, one just inside. The accuracy part is too small to show an effect or its absence. Inconclusive does not mean no effect. One Claude model only. No re-check script. | Exploratory. Weak evidence. Confirmation not started. |
 
+
+**In progress.** These agent studies run now. They have no results yet.
+
+| Study | Question | Stage |
+|---|---|---|
+| C41 | Does the format or the content of handovers help a team of AI agents? | Pilots and a first test run done. The main study waits for the PI. |
+| C43 | For which problems does a weaker model with more effort beat a stronger model with less effort? | New. Plan and pilot in work. |
+| C44 | At what point should an AI agent compact its context? Follow-up to the C42 pilot. | New. Plan and pilot in work. |
+
 ### Human behaviour studies (Lab B and Q04)
 
 These studies use open data on mood ratings and choices of people.
@@ -63,7 +72,9 @@ See Runs below for every study, including stopped ones.
 | C39 | On AutumnBench deposit B, how does spend differ by challenge type across vendors? Descriptive only. | Reported for message counts only. Spend could not be read. [Published](studies/c39-agent-message-counts/SUMMARY.md). |
 | C40 | If only the names of AI agents change and their role texts stay the same, do accuracy, critique and deference change? | Reported. [Published](studies/c40-agent-names/SUMMARY.md). |
 | C41 | Does the format or the content of handovers help a team of AI agents? | Pilots done. The first test run of the main study passed. The main study waits for the PI. |
-| C42 | When should an AI agent compact its context? | Pilot done. No follow-up study yet. |
+| C42 | When should an AI agent compact its context? | Pilot done. Follow-up is C44. |
+| C43 | For which problems does a weaker model with more effort beat a stronger model with less effort? | Plan and pilot in work. |
+| C44 | Follow-up to C42: at what point should an AI agent compact its context? | Plan and pilot in work. |
 
 **Human behaviour studies (Lab B and Q04)**
 
