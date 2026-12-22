@@ -47,12 +47,7 @@ These studies use open data on mood ratings and choices of people.
 | **One person factor gives a small, borderline gain (0.019 nats per screen).** | [Q04](studies/q04-price-list-factors/SUMMARY.md) | Do a person's answers on some price-list screens help to predict where the person switches on a different family of screens? | One person factor adds a small gain (0.019 nats per screen, fixed-gain 90% CI 0.002 to 0.035). This CI is likely too narrow. After refit widening it includes zero, so the result is borderline. Men show 0.043 and women -0.003, but this difference is not shown (Holm p 0.077, and it does not survive refit widening). The predicted probabilities are too sharp. The second script did not confirm 121 of 253 key numbers. | Exploratory pilot (200 persons). Weak evidence. Confirmation not started. |
 | **Individual models predict the next mood rating better than population models (0.62 nats per rating).** | [B22](studies/b22-new-id-mood-prediction/SUMMARY.md) | For a new id in the phone game, how much do individual happiness models gain over population models when they predict the next mood rating? | The individual model beats its population model by 0.62 nats per rating (95% CI 0.60 to 0.63). It also beats a rule that expects the last rating again, by 0.41. The gain grows with ratings seen. It can come from slider habits, not mood. Up to 0.57 of test ids share a profile with a training id. | Exploratory. The pipeline rates 6 of 8 prediction rows as moderate evidence (one of them a failed prediction), weak for dynamics and calibration. Confirmation not started. |
 | **The individual model beats the population model (0.62 to 0.64 nats per rating), but most of the gain is each device's rating level and spread, and the re-check confirms few numbers.** | [B33](studies/b33-new-device-mood-prediction/SUMMARY.md) | For a new device in the phone game, how much does an individual happiness model gain over a population model, and are its predictions calibrated? | Same deposit and a similar question as B22, so not an independent check. The individual model beats the population model (widened 95% interval 0.62 to 0.64 nats per rating). A model with only an individual level and spread carries 0.84 of the gain. The calibration checks are inconclusive. 220 of 235 key numbers are not confirmed by the re-check. Most of these tags come from a re-check on a different sample. | Exploratory. Weak evidence. Confirmation not started. |
-
-**In progress.** This study runs now. It has no results yet.
-
-| Study | Question | Stage |
-|---|---|---|
-| B36 | Does a learned person state predict the next mood rating better than the individual model of B22? | Analysis done. One re-check round of the main numbers is next. |
+| **A learned person summary (JEPA) predicted the next mood rating worse than the individual model of B22 (-0.36 nats per rating), but the network also failed the checks with known answers.** | [B36](studies/b36-learned-person-latent/SUMMARY.md) | Does a person summary learned with a JEPA objective predict the next mood rating better than the individual model of B22? | The gain of the learned model J over the individual model H is -0.36 nats per rating (95% CI -0.37 to -0.35). J also lost to H on ratings that H generated, so the result is about this network, not about learned models in general. The note at the top of the full report is out of date: the latest re-check matched all 125 of 219 key numbers that it computed. Same deposit and split rule as B22, so this is a set-up check, not a confirmation of B22. | Exploratory. Weak evidence, moderate for 2 claims. Confirmation not started. |
 
 See Runs below for every study, including stopped ones.
 
@@ -62,7 +57,7 @@ See Runs below for every study, including stopped ones.
 ## Runs
 
 <details>
-<summary><b>All study projects in the pipeline (status on 21 Dec 2026)</b></summary>
+<summary><b>All study projects in the pipeline (status on 22 Dec 2026)</b></summary>
 
 <br>
 
@@ -91,7 +86,7 @@ See Runs below for every study, including stopped ones.
 | B22 | For a new id in the phone game, how much do individual happiness models gain over population models when they predict the next mood rating? | Reported. [Published](studies/b22-new-id-mood-prediction/SUMMARY.md). |
 | B31 | How stable are happiness-model parameters across repeated plays, and how much change is more than estimation noise? | Stopped at the analysis stage. It failed its own sanity check after two plan changes. |
 | B33 | For a new device in the phone game, how much does an individual happiness model gain over a population model, and are its predictions calibrated? | Reported. [Published](studies/b33-new-device-mood-prediction/SUMMARY.md). |
-| B36 | Does a learned person state predict the next mood rating better than the individual model of B22? | Running at the analysis stage. |
+| B36 | Does a person summary learned with a JEPA objective predict the next mood rating better than the individual model of B22? | Reported. [Published](studies/b36-learned-person-latent/SUMMARY.md). |
 | Study 1 (no card id) | How does mood couple to later choices? Planned as a confirmatory study. | Paused at the design stage. |
 
 The labs also hold candidate cards. These have not started as studies, so the table does not show them.

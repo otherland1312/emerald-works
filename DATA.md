@@ -8,17 +8,18 @@
 | B20 | Rutledge, Risky decision and happiness task (The Great Brain Experiment smartphone app), version 4 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | B22 | Same deposit as B20 (also Dryad doi 10.5061/dryad.prr4xgxkk) | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | B33 | Same deposit as B20 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
+| B36 | Same deposit as B20 | [Zenodo record 4421847](https://zenodo.org/records/4421847) | CC0 1.0 |
 | Q04 | Econographics replication data (YouGov, one wave), version 1 | [Harvard Dataverse, doi 10.7910/DVN/IGVOFO](https://doi.org/10.7910/DVN/IGVOFO) | CC0 1.0 |
 | C39 | Anonymous, AutumnBench Experiments, version 3 (agent message histories) | [Zenodo, doi 10.5281/zenodo.17728515](https://doi.org/10.5281/zenodo.17728515) | CC BY 4.0 |
 | C40 | Own test items, made by a script with fixed seeds (no outside data, no human data) | [`gen_items_main.py`](studies/c40-agent-names/code/gen_items_main.py) | Items CC BY 4.0, code MIT |
 
 ## The GBE deposit
 
-The deposit is public under CC0. It uses anonymous sequential ids. It also has a file with depression questionnaire data (`depData`). B20, B22 and B33 do not use that file. We give no legal opinion on the data protection status of the deposit.
+The deposit is public under CC0. It uses anonymous sequential ids. It also has a file with depression questionnaire data (`depData`). B20, B22, B33 and B36 do not use that file. We give no legal opinion on the data protection status of the deposit.
 
-## Exploration and confirmation split (B20, B22 and B33)
+## Exploration and confirmation split (B20, B22, B33 and B36)
 
-The pipeline split the ids once, at random, 60 to 40. The exploration part has 28,386 ids. The confirmation part has 18,681 ids. B20, B22 and B33 used only the exploration part. B22 and B33 split the exploration ids again, by a fixed hash, into training ids and test ids. B33 has its own validity rules and hash split, so its test set (14,171 devices) differs from the B22 test set (10,159 ids).
+The pipeline split the ids once, at random, 60 to 40. The exploration part has 28,386 ids. The confirmation part has 18,681 ids. B20, B22, B33 and B36 used only the exploration part. B22, B33 and B36 split the exploration ids again, by a fixed hash, into training ids and test ids. B33 has its own validity rules and hash split, so its test set (14,171 devices) differs from the B22 test set (10,159 ids). B36 uses the B22 split rule and validity rules. The pipeline checked that its test set has the B22 count (10,159 ids).
 
 > [!WARNING]
 > The confirmation data is public in the deposit. It is sealed only inside our pipeline. We will publish the split when we run the confirmation test. Until then, a run on the full deposit gives different numbers.
@@ -93,6 +94,20 @@ The deposit is public under CC BY 4.0. Zenodo lists the creator as "Anonymous". 
 
 > [!NOTE]
 > Until the split is public, you cannot reproduce the numbers exactly. A run on the full deposit mixes in the held-back ids.
+
+## Run the B36 scripts
+
+1. Get `subjData.tsv` as for B20. The analysis script expects it at `/data/gbe/subjData.tsv`. It has only the exploration ids.
+2. Get `code/vocabulary.csv`. The analysis script expects it at `/job/vocabulary.csv`.
+3. In `code/analysis.py`, set `DATA` and `VOCAB` near the top to your copies. In `code/rederive.py`, change `DATA` (the folder with the table) and `DUMP` (the folder with the saved arrays of the analysis run).
+4. Set the environment variable `FACTORY_SANDBOX_S` to a time budget in seconds. The analysis script stops if it is not set. `rederive.py` uses 1800 seconds if it is not set.
+5. Keep `code/factoryplot.py` next to the scripts. The scripts write results and figures to `/out/`. To keep checkpoints and allow a resume, set `FACTORY_CKPT=/ckpt` and `FACTORY_CKPT_RUN` to a run name.
+6. Run `analysis.py`. The full run is long. When the time budget is used, the script stops with exit code 75. Run it again to continue from the checkpoints.
+7. Copy the `dump_*` files from `/out/` to the `DUMP` folder. Copy `/out/results.json` away. Then run `rederive.py`.
+8. The word "blind" in the code means a second, separately written script. It is a code check (see step 5 in [METHOD.md](METHOD.md)).
+
+> [!NOTE]
+> Until the split is public, you cannot reproduce the numbers exactly. A run on the full deposit mixes in the held-back ids. `rederive.py` checks the saved arrays against the sha256 values of the pipeline run. With other data, this check stops the script. The saved arrays contain the test ids. They are not in this repo.
 
 ## Run the C39 scripts
 

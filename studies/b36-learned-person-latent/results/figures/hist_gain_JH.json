@@ -1,0 +1,1 @@
+{"name": "hist_gain_JH", "kind": "hist", "labels": ["Per-id mean gain J over H (nats per rating)", "Number of ids"], "n_plotted": 10159, "n_inferential": "n_ids_heldout"}
