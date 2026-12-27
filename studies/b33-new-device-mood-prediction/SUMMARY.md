@@ -74,6 +74,8 @@ The confirmation part of the data stays locked. The pipeline has not used it. Th
 
 **Data.** Rutledge et al., Great Brain Experiment risky decision and happiness task, Zenodo record 4421847, CC0 1.0. It is the same deposit as Dryad doi 10.5061/dryad.prr4xgxkk. B20 and B22 used the same deposit and only its exploration part. This repo does not include the data.
 
+**Model.** The happiness model follows Rutledge, Skandali, Dayan and Dolan (2014), A computational and neural model of momentary subjective well-being, PNAS 111(33), 12252-12257.
+
 **Figures.** All figures in `results/figures/` show counts over the test devices (14,171 devices). No figure shows the data of a single device.
 
 | Figure | What it shows |

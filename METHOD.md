@@ -30,7 +30,7 @@ The Research Factory is the AI pipeline that makes each study. A study goes thro
 
 ## Reviews
 
-Each step gets two AI reviews. One reviewer knows the project rules. The other reviewer reads the work fresh. An adjudicator then compares both reviews.
+An AI critic reviews most steps. The access step and the writing step have no reviewer. The final report gets two AI reviews. One reviewer knows the project rules. The other reviewer reads the work fresh. An adjudicator then compares both reviews.
 
 > [!WARNING]
 > These are AI reviews, not peer review. AI reviewers can be too positive.

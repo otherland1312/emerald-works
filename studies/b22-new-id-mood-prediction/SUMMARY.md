@@ -10,7 +10,7 @@
 
 - **Data.** Players of the Great Brain Experiment app played a short gambling game on their phones. Each play has 30 choice trials and 12 happiness ratings on a scale from 0 to 100. B22 uses one play per id, from the exploration part only. A fixed hash split the ids into training ids and test ids. All gains are on 10,159 test ids.
 - **Models.** The **population model P** uses no ratings from the current play. The **individual model H** updates on the ratings that the id gave earlier in the same play. The **gain** is the mean difference in log score per rating. The unit is nats (natural log). Higher is better.
-- **Main result.** H beats P by 0.62 nats per rating (95% CI 0.60 to 0.63). H also beats a shared rule that expects the last rating again, by 0.41 (95% CI 0.39 to 0.42). An individual intercept alone beats that rule by only 0.06. A population model that uses recent ratings was not tested.
+- **Main result.** H beats P by 0.62 nats per rating (95% CI 0.60 to 0.63). H also beats a shared rule that expects the last rating again, by 0.41 (95% CI 0.39 to 0.42). An individual intercept alone beats that rule by only 0.06. A population model that uses recent ratings was not tested. P uses no ratings of the current play, so it is a weak baseline. The gain over the last-rating rule is the stronger test.
 - **More ratings, more gain.** The gain over P grows from 0.44 after 1 rating to 0.74 after 11 ratings. Most of this rise comes from H. P changes only a little with position in the play.
 - **Groups.** The gain is 0.74 on the early app designs and 0.55 on the later designs. Design is tied to period and cohort. Thus this is a description, not a cause.
 - **Meaning.** An individual model predicts the next rating of a new id better. It can learn a habit of slider use or short-term carry-over between ratings. It does not show that it learns a mood state.
@@ -66,6 +66,8 @@ The confirmation part of the data stays locked. The pipeline has not used it. Th
 <summary>About the data and the figures</summary>
 
 **Data.** Rutledge et al., Great Brain Experiment risky decision and happiness task, Zenodo record 4421847, version 4, CC0 1.0. It is the same deposit as Dryad doi 10.5061/dryad.prr4xgxkk. B20 used the same deposit and the same exploration and confirmation split. This repo does not include the data.
+
+**Model.** The happiness model follows Rutledge, Skandali, Dayan and Dolan (2014), A computational and neural model of momentary subjective well-being, PNAS 111(33), 12252-12257.
 
 **Figures.** Both figures in `results/figures/` show one value per test id (10,159 ids). No figure shows an id.
 

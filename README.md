@@ -13,7 +13,7 @@
 </div>
 
 > [!IMPORTANT]
-> An AI pipeline (Claude models in the Research Factory) made the plans, code and reports. AI critics reviewed each step. A second script re-checked part of the key numbers (see each study). C40 is an exception. Only its card had AI reviews, and no second script re-checked its numbers. The PI chose the questions, made the decisions and is accountable for this repo.
+> An AI pipeline (Claude models in the Research Factory) made the plans, code and reports. AI critics reviewed most steps, and two AI reviewers and an adjudicator reviewed each final report. A second script re-checked part of the key numbers (see each study). No re-check passed in full. A re-check passes only if it computes every key number. C40 is an exception. Only its card had AI reviews, and no second script re-checked its numbers. The PI chose the questions, made the decisions and is accountable for this repo.
 >
 > These are AI reviews, not peer review. No study here has had an independent human expert review yet.
 

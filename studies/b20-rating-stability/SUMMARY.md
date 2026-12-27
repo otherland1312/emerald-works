@@ -9,7 +9,7 @@
 ## In short
 
 - **Data.** Players of the Great Brain Experiment app played a short gambling game on their phones. They rated their happiness 12 times per play. The main sample has 8,867 ids with two or more valid plays. We set aside 375 ids that changed game version.
-- **Model.** For each play, a simple model gives two numbers. The **rating level** is the baseline position of the happiness slider. The **feedback weight** shows how much recent wins and losses move the rating.
+- **Model.** For each play, a simple model from Rutledge et al. (2014) gives two numbers. The **rating level** is the baseline position of the happiness slider. The **feedback weight** shows how much recent wins and losses move the rating.
 - **Rating level.** About half of its variation comes from the id. The other half comes from play to play. The value is 0.54 (95% CI 0.52 to 0.56). This only just clears the bar of 0.5 in the plan. In the one drift simulation, the bias is larger than this margin. Thus slow drift could erase the pass.
 - **Feedback weight.** It has a stable personal part. But it changes between plays much more than the plan predicted. Slider habits alone can cause changes of this size.
 - **Meaning.** A stable rating level is not a stable mood. It can show how people use the slider.
@@ -26,7 +26,7 @@
 > [!WARNING]
 > **Known problems**
 >
-> - **Simulation calibration fault.** Our plain test finds play-to-play change in most simulated runs that have no real change. Every simulation-based check in the report uses this code. Thus the size of those caveats is also uncertain.
+> - **Simulation calibration fault.** Our plain test finds play-to-play change in every simulated run that has no real change. The test is void and is not used as evidence. A variant with the true residual SD still finds change in most of these runs. Every simulation-based check in the report uses this code. Thus the size of those caveats is also uncertain.
 > - **The re-check is a code check, not a replication.** A second script computed the main numbers again. The two scripts aligned their choices over several rounds. They also appear to share random draws. 125 of 139 key numbers match. Most of the 14 others are counts that differ by one play.
 > - **Some rules were set while results were visible.** The last change to the plan was on 4 Nov 2026. We fixed the validity rule and the calibrated tests later, in fix rounds after we saw results. The full report lists every deviation from the plan.
 > - **Mixed time spans.** Most back-to-back plays were on the same day. But about 4 in 10 of the pairs behind the ICC are two weeks or more apart. The model does not separate the two. Over more than two weeks, the correlation is lower (0.30).
@@ -52,6 +52,10 @@ The confirmation test is still to come. It will test the main predictions one ti
 <summary>About the data and the figure</summary>
 
 **Data.** Rutledge, Great Brain Experiment risky decision and happiness task, Zenodo record 4421847, version 4, CC0 1.0. This repo does not include the data.
+
+**Model.** The happiness model follows Rutledge, Skandali, Dayan and Dolan (2014), A computational and neural model of momentary subjective well-being, PNAS 111(33), 12252-12257.
+
+**Related work.** Carrillo et al. (2026), Assessing the validity and reliability of computational phenotyping of mood, PLOS Computational Biology 22(8), doi 10.1371/journal.pcbi.1014597. They tested 163 volunteers twice, two weeks apart, and report adequate test-retest reliability for baseline mood and feedback weight. The pipeline did not check this work, and this study does not compare its values with theirs.
 
 **Figure.** The figure in `results/` shows the null distribution of the play-to-play SD of rating level. It comes from 200 simulated datasets with no real play-to-play change.
 
