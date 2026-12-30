@@ -16,7 +16,8 @@ jobs:
     steps:
       - uses: actions/checkout@v7.0.1
       - name: The tag is the version in CITATION.cff
-        run: test "$GITHUB_REF_NAME" = "v$(sed -n 's/^version: //p' CITATION.cff)"
+        run: |
+          test "$GITHUB_REF_NAME" = "v$(sed -n 's/^version: //p' CITATION.cff)"
       - name: Notes from the list of changes
         run: python3 tests/notes.py "$GITHUB_REF_NAME" > notes.md && cat notes.md
       - run: gh release create "$GITHUB_REF_NAME" --verify-tag --title "Emerald Works ${GITHUB_REF_NAME#v}" --notes-file notes.md

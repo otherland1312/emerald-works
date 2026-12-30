@@ -2,6 +2,10 @@
 
 Newest first. Each version is a GitHub release with the same text.
 
+## 0.3.1, 30 December 2026
+
+**Fixed:** The release workflow file could not be read, so 0.3.0 has a tag but no release. This version makes the first release. It contains all changes of 0.3.0 listed in CHANGES.md.
+
 ## 0.3.0, 28 December 2026
 
 **New:** B36, a learned person summary (JEPA) against the individual mood model of B22.
