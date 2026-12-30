@@ -2,7 +2,7 @@
 
 Newest first. Each version is a GitHub release with the same text.
 
-## Next version, not released
+## 0.4.0, 30 December 2026
 
 **Better:** The README starts with the AI agent studies. C40 has its main numbers and a figure, the running and waiting studies are in one table, and C39 says first that it did not answer its question.
 

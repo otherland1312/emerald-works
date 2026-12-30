@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this work, please cite it as below. Code is under MIT. Text and figures are under CC BY 4.0."
-title: "Emerald Works: empirical studies run by an AI research pipeline"
+title: "Emerald Works: experiments on how AI agents behave, run by an AI research pipeline"
 authors:
   - name: "PI"
 repository-code: "https://github.com/otherland223/emerald-works"
@@ -8,4 +8,4 @@ license:
   - MIT
   - CC-BY-4.0
 date-released: 2026-12-30
-version: 0.3.1
+version: 0.4.0
