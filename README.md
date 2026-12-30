@@ -6,6 +6,8 @@
 
 **Empirical studies on open behavioural data and on AI agent behaviour, made by an AI research pipeline.**
 
+[![Tests](https://github.com/otherland223/emerald-works/actions/workflows/tests.yml/badge.svg)](https://github.com/otherland223/emerald-works/actions/workflows/tests.yml)
+[![Release](https://img.shields.io/github/v/release/otherland223/emerald-works)](https://github.com/otherland223/emerald-works/releases)
 [![Code: MIT](https://img.shields.io/badge/code-MIT-blue)](LICENSE)
 [![Text: CC BY 4.0](https://img.shields.io/badge/text-CC%20BY%204.0-lightgrey)](LICENSE-text)
 [![Status: exploratory](https://img.shields.io/badge/status-exploratory-orange)](#studies)
@@ -97,6 +99,7 @@ The labs also hold candidate cards. These have not started as studies, so the ta
 
 - [METHOD.md](METHOD.md): how the pipeline works, its limits and a glossary
 - [DATA.md](DATA.md): data sources, licences and how to run the scripts
+- [CHANGES.md](CHANGES.md): what changed in each version
 - [CITATION.cff](CITATION.cff): how to cite this work
 
 <details>
@@ -116,6 +119,10 @@ The labs also hold candidate cards. These have not started as studies, so the ta
 The full reports and records are copied from the pipeline. They are unchanged except for a few operational lines, marked "[operational detail removed]", and a few small edits for this repo. These edits are an editor's note on the word "blind", file paths changed to this repo's layout, and placeholders in angle brackets put in code format so that GitHub shows them. Some record lines are cut mid-word in the source. They contain run ids, task numbers and commit hashes. These refer to the private pipeline repo. Some records describe the re-check in stronger words than this page. Step 5 in [METHOD.md](METHOD.md) gives its exact meaning.
 
 </details>
+
+## Checks and releases
+
+Each push runs quick checks on GitHub. They test that links work, that the pages follow the house style, that JSON and Python files can be read, and that no local paths, emails or keys are in the files. They do not run the analyses, because the data is not in this repo. Each version is a [release](https://github.com/otherland223/emerald-works/releases) with its notes from [CHANGES.md](CHANGES.md).
 
 ## Licence
 
