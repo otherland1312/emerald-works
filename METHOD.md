@@ -39,6 +39,22 @@ An AI critic reviews most steps. The access step and the writing step have no re
 
 The pipeline stops and asks the PI at each real choice. Examples are a licence question, a budget, or whether to continue after repeated failed reviews. The full report logs each decision.
 
+## The re-checks study by study
+
+A re-check passes only if it computes every key number. No re-check passed in full.
+
+| Study | What the second script found | Main number |
+|---|---|---|
+| B22 | 63 of 512 key numbers differ, 2 not computed again | matches |
+| B20 | 125 of 139 key numbers match | matches |
+| Q04 | 132 of 253 match, 17 differ, 104 not computed again | matches |
+| B36 | 125 of 219 match, 94 not computed again, the networks were not trained again | matches |
+| C39 | 19 of 229 key numbers differ | matches |
+| B33 | not comparable, see below | carries a "differs" tag |
+| C40 | no second script | not re-checked |
+
+**The B33 re-check compared different data.** The B33 report counts 220 of 235 key numbers as not confirmed. The first re-check runs left out every play with a rating that is not a whole number, and that is 55% of the plays. The main analysis kept these plays. So the two scripts worked on different data, and a mismatch shows neither that a number is right nor that it is wrong. 90 of the 220 numbers differ, all from these first runs. The other 130 were not computed again. Later runs show no number that differs, but each left more than 100 key numbers not computed. A new re-check on the same plays as the main analysis is planned. Its result is open.
+
 ## Limits
 
 - The re-check script comes from the same plan. It can miss the same problems.

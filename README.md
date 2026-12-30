@@ -4,7 +4,7 @@
 
 # Emerald Works
 
-**Empirical studies on AI agent behaviour and on human behaviour, made by an AI research pipeline.**
+**Experiments on how AI agents and teams of agents behave, made by an AI research pipeline.**
 
 [![Tests](https://github.com/otherland223/emerald-works/actions/workflows/tests.yml/badge.svg)](https://github.com/otherland223/emerald-works/actions/workflows/tests.yml)
 [![Release](https://img.shields.io/github/v/release/otherland223/emerald-works)](https://github.com/otherland223/emerald-works/releases)
@@ -14,40 +14,52 @@
 
 </div>
 
-Emerald Works publishes empirical studies, many of them about how AI agents and teams of agents behave. An AI research pipeline planned, ran and wrote each study, and no human expert has reviewed them yet.
+Each study asks one question that somebody who builds agents has to decide. An AI research pipeline planned, ran and wrote the studies. No human expert has reviewed them yet, and each one lists its weak points.
 
-[AI agent studies](#ai-agent-studies) · [Studies on human behaviour](#studies-on-human-behaviour) · [What to trust and what not](#what-to-trust-and-what-not) · [How the pipeline works](METHOD.md)
+[AI agent studies](#ai-agent-studies) · [Running and next](#running-and-next) · [Other studies](#other-studies) · [What to trust and what not](#what-to-trust-and-what-not) · [How the pipeline works](METHOD.md)
 
 ## AI agent studies
 
 ### C40: Do the names of agents change how a team of agents works?
 
-**We found no clear effect.** A wrong answer from an agent called "Zeus" did not convince others clearly more often than one from "Echo", a name without authority. Agents with mythic, human or neutral names also did not differ clearly in how well they solved tasks or reviewed code. Only the names changed, and the role texts stayed the same. The study made 4,332 model calls and 22 comparisons. After the correction for so many comparisons, none showed a difference.
+**Names changed neither code review nor how often an agent gave in. The test of team accuracy was too small to tell.**
 
-Why it matters: a name is the cheapest thing to change in an agent team. In this test, the change brought no gain that we could measure.
+Many teams give their agents names like "Zeus" or "Athena". This study changed only the names and kept every role text the same.
 
-Biggest limit: one model in one setting, and the accuracy test had 26 items, which is too few to show an effect or to rule one out.
+- **The agents did use the names.** Teams with mythic names mentioned a name or a myth in 52% of their messages, the other teams in 1 to 4%.
+- **Giving in.** An agent with the right answer met a peer with a wrong one. It took over the wrong answer in 8 to 9% of the trials, whatever the peer was called.
+- **Code review.** A reviewer's precision stayed between 75 and 77% under all six sets of names, on 300 code modules each.
+
+<p align="center">
+<img src="studies/c40-agent-names/results/figures/giving-in-by-peer-name.svg" width="760" alt="How often an agent took over the wrong answer of a peer: 8.4% when the peer was called Zeus, 9.0% for Echo, 8.2% for Agent-2 and 8.8% without a name. The single groups lie between 7.1% and 10.6%.">
+</p>
+
+Of 22 planned comparisons, none showed a difference after the correction for so many comparisons. 2 were shown to be equal within 5 points, and 20 stayed open. The study made 4,332 model calls for about 207 USD.
+
+Why it matters: if names mattered, every comparison of two agent set-ups would have to control them. In this test they did not.
+
+Biggest limits: one model (claude-sonnet-5-5 in Claude Code), only one name with authority, and no test that this set-up can detect an effect of a label at all. Team accuracy had 26 items, which is too few to say anything.
 
 [C40 summary](studies/c40-agent-names/SUMMARY.md)
 
-### C44: When should an agent shorten its memory?
+## Running and next
 
-**Running now, no result yet.** An agent on a long task fills its context and must shorten it at some point. The study asks at what point it should do so. The pilot run passed, and the main study has 250 trials.
+| Study | Question | Status |
+|---|---|---|
+| C44 | An agent on a long task fills its context. At what point should it shorten it? | Running: 250 trials, the pilot passed. No result yet |
+| C41 | Does the format or the content of a handover help a team of agents more? | Pilots and a first test run are done. The main study waits for the PI |
+| C43 | For which problems does a weaker model with more effort beat a stronger model with less? | The pilot ran 18 of 24 trials and stopped at its spend limit. The main study waits for the PI |
 
-### C39: Do agents from different vendors cost different amounts on the same problems?
+## Other studies
 
-**The question about cost could not be answered.** The analysis could read only the message records, so it counted messages and not tokens or money. On 24 benchmark problems, claude-sonnet-4 and o3 wrote about the same number of messages (within a factor of 1.5, averaged over two prompt variants). For the pairs with gemini-2.5-pro, the two prompt variants do not agree. A message count is not effort, tokens or cost, so the study does not say which agent is cheaper.
+**Did not answer its question: [C39](studies/c39-agent-message-counts/SUMMARY.md).** It asked whether agents from different vendors cost different amounts on the same problems. The analysis could read only the message records, so it counted messages and not tokens or money. On 24 benchmark problems, claude-sonnet-4 and o3 wrote about the same number of messages (within a factor of 1.5, averaged over two prompt variants). For the pairs with gemini-2.5-pro, the two prompt variants do not agree. Which agent is cheaper stays open. Biggest limit: 24 problems with one run per vendor and prompt variant, and all problems were used, so nothing is left to confirm the result on.
 
-Biggest limit: 24 problems with one run per vendor and prompt variant, and all problems were used, so nothing is left to confirm the result on.
+**Five studies on human behaviour**, from open data on mood ratings and price lists. B22 is the strongest: a model that learns from the earlier ratings of a player predicts the next rating better than one model for all players, on 10,159 test ids.
 
-[C39 summary](studies/c39-agent-message-counts/SUMMARY.md)
+<details>
+<summary><b>The five studies on human behaviour</b></summary>
 
-### Waiting
-
-- **C41.** Does the format or the content of handovers help a team of AI agents? Pilots and a first test run are done. The main study waits for the PI.
-- **C43.** For which problems does a weaker model with more effort beat a stronger model with less effort? The pilot ran 18 of 24 trials and stopped at its spend limit. The main study waits for the PI.
-
-## Studies on human behaviour
+<br>
 
 These studies use open data on mood ratings and choices of people. B22, B20, B36 and B33 use the same deposit from one phone game, in which players rated their happiness 12 times per play. B33 and B36 are not independent checks of B22.
 
@@ -55,7 +67,9 @@ These studies use open data on mood ratings and choices of people. B22, B20, B36
 - **[B20](studies/b20-rating-stability/SUMMARY.md): rating stability.** Do the ratings follow a stable personal pattern when the same id plays again? The usual level of the ratings is about half personal, which only just clears the bar in the plan (0.54 against 0.5). Biggest limit: in the one drift simulation the bias is larger than this margin, so slow drift could erase the pass.
 - **[Q04](studies/q04-price-list-factors/SUMMARY.md): price lists.** In a survey, do a person's answers on some kinds of price lists help to predict the answers on a different kind? Only a little, and the wider error margin includes zero, so the result is borderline. Biggest limit: a pilot with 200 persons.
 - **[B36](studies/b36-learned-person-latent/SUMMARY.md): a learned model against the formula of B22.** Does a small neural network that learns its own summary of each id predict the next rating better than the hand-built model of B22? No, this network predicted worse. Biggest limit: the network also failed the checks with known answers, so the result is about this network and not about learned models in general.
-- **[B33](studies/b33-new-device-mood-prediction/SUMMARY.md): mood prediction for a new device.** A similar question to B22 on the same data, with more checks. The individual model again predicts better, and a model that learns only the usual level and the spread of each device's ratings gets 0.84 of the gain. Biggest limit: the re-check worked on different data, see below.
+- **[B33](studies/b33-new-device-mood-prediction/SUMMARY.md): mood prediction for a new device.** A similar question to B22 on the same data, with more checks. The individual model again predicts better, and a model that learns only the usual level and the spread of each device's ratings gets 0.84 of the gain. Biggest limit: the re-check worked on different data, see [METHOD.md](METHOD.md#the-re-checks-study-by-study).
+
+</details>
 
 ## What to trust and what not
 
@@ -63,23 +77,9 @@ These studies use open data on mood ratings and choices of people. B22, B20, B36
 
 **Who reviewed it.** AI critics reviewed most steps, and two AI reviewers and an adjudicator reviewed each final report. These are AI reviews, not peer review. No study here has had an independent human expert review yet. C40 is an exception with less review: only its card had AI reviews.
 
-**How strong the evidence is.** Every study is exploratory, and no confirmation test has run yet. The evidence is rated weak, with two exceptions. In B22 the pipeline rates 6 of 8 prediction rows as moderate (one of them is a failed prediction). In B36 it rates 2 claims as moderate.
+**How strong the evidence is.** Every study is exploratory, and no confirmation test has run yet. The pipeline rates the evidence as weak, except for parts of B22 and B36, which it rates as moderate. Some rules were set while results were visible, the plans are not public pre-registrations, and no novelty claim is made.
 
-**What the re-check is.** A second script, written from the same plan, computed part of the key numbers again. This is a code check. It is not an independent replication. A re-check passes only if it computes every key number, and no re-check passed in full.
-
-| Study | What the second script found | Main number |
-|---|---|---|
-| B22 | 63 of 512 key numbers differ, 2 not computed again | matches |
-| B20 | 125 of 139 key numbers match | matches |
-| Q04 | 132 of 253 match, 17 differ, 104 not computed again | matches |
-| B36 | 125 of 219 match, 94 not computed again, the networks were not trained again | matches |
-| C39 | 19 of 229 key numbers differ | matches |
-| B33 | not comparable, see the next paragraph | carries a "differs" tag |
-| C40 | no second script | not re-checked |
-
-**The B33 re-check compared different data.** The B33 report counts 220 of 235 key numbers as not confirmed. This count says little. The first re-check runs left out every play with a rating that is not a whole number, and that is 55% of the plays. The main analysis kept these plays. So the two scripts worked on different data, and a mismatch shows neither that a number is right nor that it is wrong. 90 of the 220 numbers differ, all from these first runs. The other 130 were not computed again. Later runs show no number that differs, but each left more than 100 key numbers not computed. A new re-check on the same plays as the main analysis is planned. Its result is open.
-
-**What holds for all studies.** Some rules were set while results were visible. The study plans are not public pre-registrations. No novelty claim is made. Each summary lists the known problems of its study.
+**What was computed twice.** For six studies a second script, written from the same plan, computed part of the key numbers again. This is a check of the code and not an independent replication. The main number matched in five studies. No re-check computed every key number, and the one of B33 compared different data. [The re-checks study by study](METHOD.md#the-re-checks-study-by-study).
 
 ## All runs
 

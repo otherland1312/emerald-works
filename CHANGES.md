@@ -4,11 +4,13 @@ Newest first. Each version is a GitHub release with the same text.
 
 ## Next version, not released
 
-**Better:** The README starts with what the repository is and with the AI agent studies: C40, then C44, which runs now, then C39. Each study has its question, its finding, why it matters and its biggest limit in plain words.
+**Better:** The README starts with the AI agent studies. C40 has its main numbers and a figure, the running and waiting studies are in one table, and C39 says first that it did not answer its question.
 
-**Better:** The studies on human behaviour have a section of their own, in short form.
+**Better:** The five studies on human behaviour are in a folded list in the section "Other studies". No study was removed.
 
-**Better:** All warnings are in one section, "What to trust and what not", after the results. It has a table of what the second script found for each study.
+**Better:** The section "What to trust and what not" is short. The table of what the second script found for each study, and the text about B33, moved to METHOD.md.
+
+**New:** A figure for C40: how often an agent took over the wrong answer of a peer, for each name of the peer.
 
 **Fixed:** B33 no longer leads with "220 of 235 key numbers not confirmed". The first re-check runs left out every play with a rating that is not a whole number (55% of the plays), and the main analysis kept them. A new re-check is planned.
 
