@@ -1,5 +1,9 @@
 # B36 · A learned person latent against the individual model
 
+**In plain words.** The study asked if a small neural network that learns its own summary of each player id predicts the next mood rating better than the hand-built individual model of B22. It does not: this network predicted worse. This matters because a learned model must beat the simple formula before it can replace it, and this one did not.
+
+**Biggest limit.** The network also failed the checks with known answers. It lost to the individual model on ratings that this model itself generated, and it did not find structure that was planted in simulated data. So the result is about this one network, not about learned models in general.
+
 **Does a person summary learned with a JEPA objective predict the next mood rating better than the individual model of B22?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)

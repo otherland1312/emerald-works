@@ -1,5 +1,9 @@
 # Q04 · Person factors in price-list choices
 
+**In plain words.** In a survey, people went down price lists and switched at one row from one option to the other. The study asked if a person's answers on some kinds of lists help to predict the switch row on a different kind. They help only a little, and the wider error margin includes zero, so the result is borderline. A clear gain would point to something personal that carries over between kinds of choices, and this pilot does not show a clear gain.
+
+**Biggest limit.** This is a pilot with 200 persons, and the second script did not confirm 121 of the 253 key numbers.
+
 **Do a person's answers on some price-list screens help to predict where the person switches on a different family of screens?**
 
 ![status: exploratory pilot](https://img.shields.io/badge/status-exploratory%20pilot-lightgrey)

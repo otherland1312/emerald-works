@@ -1,5 +1,9 @@
 # B33 · Mood prediction for a new device
 
+**In plain words.** The study asked how much a model that learns from the earlier mood ratings of a new device gains over one model for all devices, and if its predictions are calibrated. The individual model predicts better, on 14,171 test devices, but a model that learns only the usual level and the spread of each device's ratings already gets 0.84 of that gain. This matters because level and spread can be a slider habit, so the study does not show that the model learns how mood reacts to wins and losses.
+
+**Biggest limit.** The re-check compared different data. The report counts 220 of 235 key numbers as not confirmed, but this count says little. The first re-check runs left out every play with a rating that is not a whole number, and that is 55% of the plays. The main analysis kept these plays. So a mismatch shows neither that a number is right nor that it is wrong. A new re-check on the same plays as the main analysis is planned. Its result is open.
+
 **For a new device, how much does an individual happiness model gain over a population model in predicting the next mood rating, and are its predictions calibrated?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)

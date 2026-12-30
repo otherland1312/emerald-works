@@ -1,5 +1,9 @@
 # C40 · Agent names and agent behaviour
 
+**In plain words.** This study asked if a team of AI agents works differently when only the names of the agents change and their role texts stay the same. No clear effect was found: after the correction for many comparisons, none of 22 comparisons showed a difference in accuracy, in the precision of a code reviewer or in how often an agent gave in to a peer's wrong answer. This matters because a name is the cheapest thing to change in an agent team, and a name effect would have to be controlled in every test of an agent set-up.
+
+**Biggest limit.** One model in one setting. The accuracy part had 26 items, which is too few to show an effect or to rule one out. No second script re-checked the numbers.
+
 **If only the names of AI agents change and their role texts stay the same, do accuracy, critique and deference change?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)

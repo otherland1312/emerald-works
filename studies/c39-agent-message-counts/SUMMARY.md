@@ -1,5 +1,9 @@
 # C39 · Agent message counts of three vendors
 
+**In plain words.** The study card asked if AI agents from different vendors need different numbers of steps, tokens and money on the same benchmark problems. That question could not be answered, because the analysis could read only the message records. On the narrower question of message counts, claude-sonnet-4 and o3 wrote about the same number of messages (within a factor of 1.5, averaged over two prompt variants). The cost question matters for the choice of a model for agent work, and it is still open: a message count is not effort, tokens or cost.
+
+**Biggest limit.** 24 problems with one run per vendor and prompt variant. All problems were used, so nothing is left to confirm the result on.
+
 **On the same benchmark problems, do AI agents from different vendors write different numbers of messages?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)

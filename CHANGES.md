@@ -2,6 +2,22 @@
 
 Newest first. Each version is a GitHub release with the same text.
 
+## Next version, not released
+
+**Better:** The README starts with what the repository is and with the AI agent studies: C40, then C44, which runs now, then C39. Each study has its question, its finding, why it matters and its biggest limit in plain words.
+
+**Better:** The studies on human behaviour have a section of their own, in short form.
+
+**Better:** All warnings are in one section, "What to trust and what not", after the results. It has a table of what the second script found for each study.
+
+**Fixed:** B33 no longer leads with "220 of 235 key numbers not confirmed". The first re-check runs left out every play with a rating that is not a whole number (55% of the plays), and the main analysis kept them. A new re-check is planned.
+
+**Fixed:** The README says that C39 could not answer its original question about cost.
+
+**New:** Each SUMMARY.md starts with the question, the finding, why it matters and the biggest limit in plain words. No number and no verdict below changed.
+
+**New:** METHOD.md explains the statistics words that the summaries use.
+
 ## 0.3.1, 30 December 2026
 
 **Fixed:** The release workflow file could not be read, so 0.3.0 has a tag but no release. This version makes the first release. It contains all changes of 0.3.0 listed in CHANGES.md.

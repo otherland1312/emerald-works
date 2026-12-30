@@ -1,5 +1,9 @@
 # B22 · Mood prediction for a new id
 
+**In plain words.** A phone game asked its players 12 times per play how happy they were. The study asked if a model that learns from the earlier ratings of a new player id predicts the next rating better than one model for all ids. It does, on 10,159 test ids, and it also beats the rule that the next rating equals the last one. This is a measure of how much a few ratings from one id are worth for prediction.
+
+**Biggest limit.** The gain can come from how an id uses the slider, not from mood. Up to 0.57 of the test ids share a coarse profile with a training id, so the same person can be in both parts.
+
 **For a new id in the phone game, how much do individual happiness models gain over population models in predicting the next mood rating?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)

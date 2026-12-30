@@ -63,3 +63,18 @@ The full reports are pipeline records. They use these terms.
 | Primary and alternative reading | Two readings of an open data rule. The report gives both. |
 | Stage names (2-data, 5-analysis, 9-paper-review) | The steps above. |
 | Limitations found by the factory | Critic findings from all rounds, also early pilot rounds. Some numbers there come from those rounds and were replaced later. |
+
+## Statistics words in the summaries
+
+The front page leaves these words out. The summaries use them.
+
+| Term | Meaning |
+|---|---|
+| Gain, nats per rating | How much better one model predicts than another. It is the mean difference in log score per rating. The unit is the nat (natural log). 0 means equal, and higher is better. |
+| CI | Confidence interval. A range around a number that shows how uncertain it is. Each summary gives its type (95% or 90%). |
+| Contrast | One comparison of two conditions, for example mythic names against neutral ids in C40. |
+| Holm correction | A rule that makes each test stricter when a study runs many tests. C40 and Q04 use it. C39 uses the Benjamini-Hochberg rule for the same purpose. |
+| Log ratio | The natural log of the ratio of two counts. 0 means equal counts. C39 uses a bound of plus or minus the log of 1.5, which is a factor of 1.5. |
+| Equivalent | The whole interval lies inside a margin that the plan fixed. |
+| Inconclusive | The data show neither a difference nor equivalence. It does not mean "no effect". |
+| Calibration, PIT | A check if the predicted probabilities fit what happened. The PIT (probability integral transform) checks the shape of the predicted distribution. |

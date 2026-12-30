@@ -1,5 +1,9 @@
 # B20 · Rating stability across repeated plays
 
+**In plain words.** A phone game asked its players 12 times per play how happy they were. The study asked if these ratings follow a stable personal pattern when the same id plays again. The usual level of the ratings is about half personal, which only just clears the bar in the plan (0.54 against 0.5), and the response to wins and losses changes between plays much more than the plan predicted. This matters because a personal mood model is only useful if its numbers stay similar from one play to the next.
+
+**Biggest limit.** The pass is narrow. In the one drift simulation, the bias is larger than the margin, so slow drift could erase the pass. A stable rating level can also show how people use the slider, not a stable mood.
+
 **Do happiness ratings follow a stable personal pattern when people play the same phone game again?**
 
 ![status: exploratory](https://img.shields.io/badge/status-exploratory-lightgrey)
